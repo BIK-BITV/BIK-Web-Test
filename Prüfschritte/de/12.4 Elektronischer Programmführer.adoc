@@ -4,19 +4,29 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-tbd
+Wenn das Webangebot ein elektronischen Programmführer (EPG), so muss bei den gelisteten Nedien Informationen zur Verfügbarkeit von Untertiteln, Audiodeskription, gesprochenen Untertiteln und Gebärdensprachdolmetschung enthalten.
 
 == Warum wird das geprüft?
 
-tbd
+Hinweise auf verfügbare Barrierefreiheitsfunktionen im elektronischen Programmführer helfen Menschen, die diese brauchen, bei der Auswahl von für sie geeigneten Medien, bevor diese Medien geladen werden oder der Zugang zu ihnen gekauft wird.
 
 == Wie wird das geprüft?
+=== 1. Anwendbarkeit des Prüfschritts
 
-tbd
+Der Prüfschtit ist anwendbar auf elektonische Programmführer. Dazu gehören auch Mediatheken, die auf ihren Übersichtsseiten eine größere Anzehl von Medien auflisten.
+
+=== 2. Prüfung
+1. Medien aufrufen gei denen Untertitelung, Audiodeskription, geprochene Untertitel oder Gebärdensprachdolmetschung vorhanden sind.
+2. Prüfen ob die vorhandenen Barrierefreihietsfunktionen auf der Übersichtssseite zugänglich angezeigt werden. Geschieht dies allein durch konventionelle Symbole, muss auch geprüft werden, ob für diese verständlche zugänglich (also programmatisch ermittelbare) Namen vorhanden sind. Dies kann über die Prüfung der Screenreader-Ausgabe oder eine Inspektion des Quellcodes geschehen.
+
+=== Bewertung
+==== Erfüllt
+
+* Das Vorhandensein von Barrierefreiheitsfunktionen auf Medien wird im elektronischen Programmführer korrekt und auf zugängliche Art angezeigt.
 
 == Quellen?
 
-tbd
+Zurzeit keine.
 
 == Einordnung des Prüfschritts
 
