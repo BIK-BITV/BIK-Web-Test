@@ -28,7 +28,7 @@ denn viele Nutzende werden ohne ausdrückliche Hinweise diese Funktionen nicht e
 === 1. Anwendbarkeit des Prüfschritts
 
 Dieser Prüfschritt ist anwendbar, wenn ein Webangebot technische Dokumentation des Webangebots bietet, ggf. auch über einen Link auf eine offizielle (also vom Anbieter selbst verantwortete) Seite.
-Ggf. verfügbare Dokumentation technischer Aspekte durch Dritte (also nicht durch den Anbieter selbst) gilt nicht als techische Dokumentation der IKT im Sinne dieses Prüfschritts.
+Die Dokumentation technischer Aspekte durch Dritte (also nicht durch den Anbieter selbst) gilt nicht als techische Dokumentation des Webangebots im Sinne dieses Prüfschritts.
 
 Inhalte, die nicht die Nutzung des Webangebots selbst betreffen, gelten hierbei nicht als technische Dokumentation. 
 Die Erklärung zur Barrierefreiheit gilt als Teil der technischen Dokumentation des Angebots.
