@@ -11,7 +11,7 @@ Zu Barrierefreiheits-Funktionen bzw. Einstellungen gehören zum Beispiel:
 
 * Vorlesefunktionen
 * Informationen in Leichter Sprache oder Gebärdensprache
-* Funktionen zum Einstellen individueller Farbschemata (z. B. ein Hochkontrastmodus)
+* Funktionen zum Einstellen individueller Farbschemata (z. B. ein über ein alternaives CSS umgesetzter Hochkontrastmodus)
 * Funktionen zur Anpassung von Textgrößen oder Textabständen
 * Hinweise über verfügbare Tastaturkurzbefehle oder deren Anpassung
 * Hinweise auf die vorausgesetzte technische Umgebung fürs einwandfreie Funktionieren des Angebots
