@@ -57,7 +57,7 @@ Der Prüfschritt bezieht sich auf Dokumentation zur Nutzung von IKT, also nicht 
 
 * Der Prüfschritt verlangt nicht, dass zusätzliche Barrierefreiheits-Funktionen oder -Eigenschaften bereitgestellt werden. 
 Nur: Wenn sie existieren, sollen sie dokumentiert sein.
-* Barrierefreiheits-Funktionen des Betriebssystems bzw. des Browsers sind dort bereits dokumentiert. Dort einstellbare Funktionen wie Schriftergrößerung, Farbschemata, Fokushervorhebung müssen nicht in der Dokumentation des Webangebots erfasst sein. Die Anforderung betrifft Funktionen, die vom Webangebot selbst implementiert werden - egal, ob von Autoren selbst erstellt oder über Drittanbieter eingebunden.
+* Barrierefreiheits-Funktionen des Betriebssystems bzw. des Browsers sind dort bereits dokumentiert. Dort einstellbare Funktionen wie Schriftvergrößerung, Farbschemata, Fokushervorhebung usw. müssen nicht in der Dokumentation des Webangebots erfasst sein. Die Anforderung betrifft Funktionen, die vom Webangebot selbst implementiert werden - egal, ob von Autoren selbst erstellt oder über Drittanbieter eingebunden.
 
 * Manche Barrierefreiheitsfunktionen, etwa Kontrastschalter im Kopfbereich, 
 ändern unmittelbar die Darstellung der Seite und können damit als selbsterklärend gelten. 
