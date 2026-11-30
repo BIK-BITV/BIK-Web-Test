@@ -14,7 +14,7 @@ Zu Barrierefreiheits-Funktionen bzw. Einstellungen gehören zum Beispiel:
 * Funktionen zum Einstellen individueller Farbschemata (z. B. ein Hochkontrastmodus)
 * Funktionen zur Anpassung von Textgrößen oder Textabständen
 * Hinweise über verfügbare Tastaturkurzbefehle oder deren Anpassung
-* Funktionen für eine deutlichere Darstellung des Mauszeigers oder des Tastaturfokus
+* Einstellungen für eine deutlichere Darstellung des Mauszeigers oder des Tastaturfokus
 * Hinweise auf die vorausgesetzte technische Umgebung fürs einwandfreie Funktionieren des Angebots
 * Besondere Bedienungsarten für die Tastaturbedienung, z.B. spezielle Tastenkombinationen bei Nutzung von assistiven Technologien
 * Informationen zur (möglicherweise eingeschränkten) Kompatibilität mit assistiven Technologien
@@ -44,6 +44,7 @@ oder separat verfügbar sein.
 
 === 3. Hinweise
 ==== 3.1 Was ist Dokumentation zur Nutzung von IKT?
+
 Der Prüfschritt bezieht sich auf Dokumentation zur Nutzung von IKT, also nicht auf das, was an inhaltlichen Informationen im Webangebot bereitgestellt wird. Beispiele für das, was hier mit Dokumentation gemeint ist, wären etwa 
 
 * Hinweise zum Erstellen von Nutzerprofilen 
@@ -56,8 +57,7 @@ Der Prüfschritt bezieht sich auf Dokumentation zur Nutzung von IKT, also nicht 
 
 * Der Prüfschritt verlangt nicht, dass zusätzliche Barrierefreiheits-Funktionen oder -Eigenschaften bereitgestellt werden. 
 Nur: Wenn sie existieren, sollen sie dokumentiert sein.
-Barrierefreiheits-Funktionen des Betriebssystems bzw. des Browsers sind bereits in diesen dokumentiert. 
-Die Anforderung betrifft also Funktionen, die vom Webangebot selbst implementiert werden - egal, ob von Autoren selbst erstellt oder über Drittanbieter eingebunden.
+* Barrierefreiheits-Funktionen des Betriebssystems bzw. des Browsers sind dort bereits dokumentiert. Dort einstellbare Funktionen wie Schriftergrößerung, Farbschemata, Fokushervorhebung müssen nicht in der Dokumentation des Webangebots erfasst sein. Die Anforderung betrifft Funktionen, die vom Webangebot selbst implementiert werden - egal, ob von Autoren selbst erstellt oder über Drittanbieter eingebunden.
 
 * Manche Barrierefreiheitsfunktionen, etwa Kontrastschalter im Kopfbereich, 
 ändern unmittelbar die Darstellung der Seite und können damit als selbsterklärend gelten. 
