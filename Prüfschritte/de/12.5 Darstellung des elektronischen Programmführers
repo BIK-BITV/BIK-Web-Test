@@ -15,11 +15,20 @@ angezeigt werden, erleichtert dies Menschen, die bestimmte Funktionen brauchen, 
 
 == Wie wird das geprüft?
 
-tbd
+
+=== 1. Anwendbarkeit des Prüfschritts
+
+Der Prüfschritt ist anwendbar auf elektronische Programmführer öffentlich rechtlicher oder privater Mediatheken, 
+die auf ihren Übersichtsseiten eine größere Anzahl von Medien für Download oder Streaming auflisten.
+
+=== 2. Prüfung
+
+Im elektronischen Programmführer Medien aufrufen, bei denen Untertitelung, Audiodeskription, gesprochene Untertitel oder Gebärdensprachdolmetschung vorhanden sind. 
+Dies ist zum Beispiel häufiger bei Nachrichtensendungen der Fall. Prüfen, ob vorhandenene Barrierefreiheits-Funktionen der Medien bereits auf der Übersichtssseite zugänglich angezeigt werden. Geschieht dies allein durch konventionelle Symbole, muss auch geprüft werden, ob für diese zugängliche (also programmatisch ermittelbare) Namen bzw. Beschreibungen ausgegeben werden. Dies kann über die Prüfung der Screenreader-Ausgabe oder eine Inspektion des Quellcodes geschehen. Kürzel wie UT (Untertitel) AD (Audiodeskription) oder DGS (Deutsche Gebärdensprache) können im Kontext einer Medienlistung als ausreichend verständlich eingestuft werden.
 
 == Quellen?
 
-tbd
+Zurzeit keine.
 
 == Einordnung des Prüfschritts
 
