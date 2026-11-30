@@ -22,7 +22,7 @@ Der Prüfschritt ist anwendbar auf elektronische Programmführer öffentlich rec
 === 3. Bewertung
 ==== Erfüllt
 
-* Das Vorhandensein von Barrierefreiheitsfunktionen auf Medien wird im elektronischen Programmführer korrekt und auf zugängliche Art angezeigt.
+* Das Vorhandensein von Barrierefreiheits-Funktionen auf Medien wird im elektronischen Programmführer korrekt und auf zugängliche Art angezeigt.
 
 == Quellen?
 
