@@ -19,7 +19,7 @@ Der Prüfschritt ist anwendbar auf elektronische Programmführer öffentlich rec
 1. Im elektronischen Programmführer Medien aufrufen, bei denen Untertitelung, Audiodeskription, geprochene Untertitel oder Gebärdensprachdolmetschung vorhanden sind. Dies ist zum Beispiel häufiger bei Nachrichtensendungen der Fall.
 2. Prüfen, ob die vorhandenen Barrierefreiheits-Funktionen der Medien auf der Übersichtssseite zugänglich angezeigt werden. Geschieht dies allein durch konventionelle Symbole, muss auch geprüft werden, ob für diese zugängliche (also programmatisch ermittelbare) Namen bzw. Beschreibungen ausgegeben werden. Dies kann über die Prüfung der Screenreader-Ausgabe oder eine Inspektion des Quellcodes geschehen. Kürzel wie UT (Untertitel) AD (Audiodeskription) oder DGS (Deutsche Gebärdensprache) können im Kontext einer Medienlistung als ausreichend verständlich eingestuft werden.
 
-=== Bewertung
+=== 3. Bewertung
 ==== Erfüllt
 
 * Das Vorhandensein von Barrierefreiheitsfunktionen auf Medien wird im elektronischen Programmführer korrekt und auf zugängliche Art angezeigt.
