@@ -30,10 +30,10 @@ Zurzeit keine.
 
 == Einordnung des Prüfschritts
 
-=== Abgrenzung zu Prüfschritt 12.5 Darstellung des elektronischen Proframmführers
+=== Abgrenzung zu Prüfschritt 12.5 Darstellung des elektronischen Programmführers
 
-In diesem Prüfschritt wird eprüft, ob vorhandene Barrierefreiheits-Funktionen von Medien im elektronischen Proframmführer überhaupt zugänglich angezeigt werden.
-Im Prüfschritt 12.5 Darstellung des elektronischen Proframmführers wird geprüft, ob diese Anzeige ohne Aufruf der Medien schon verfügbar ist, in der Regel in einer Auflistung von Medien.
+In diesem Prüfschritt wird geprüft, ob vorhandene Barrierefreiheits-Funktionen von Medien im elektronischen Programmführer überhaupt zugänglich angezeigt werden.
+Im Prüfschritt 12.5 Darstellung des elektronischen Programmführers wird geprüft, ob diese Anzeige ohne Aufruf der Medien schon verfügbar ist, in der Regel in einer Auflistung von Medien.
 
 === Einordnung des Prüfschritts nach EN 301 549 V4.1.1
 
