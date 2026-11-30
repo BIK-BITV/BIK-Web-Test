@@ -14,7 +14,6 @@ Zu Barrierefreiheits-Funktionen bzw. Einstellungen gehören zum Beispiel:
 * Funktionen zum Einstellen individueller Farbschemata (z. B. ein Hochkontrastmodus)
 * Funktionen zur Anpassung von Textgrößen oder Textabständen
 * Hinweise über verfügbare Tastaturkurzbefehle oder deren Anpassung
-* Einstellungen für eine deutlichere Darstellung des Mauszeigers oder des Tastaturfokus
 * Hinweise auf die vorausgesetzte technische Umgebung fürs einwandfreie Funktionieren des Angebots
 * Besondere Bedienungsarten für die Tastaturbedienung, z.B. spezielle Tastenkombinationen bei Nutzung von assistiven Technologien
 * Informationen zur (möglicherweise eingeschränkten) Kompatibilität mit assistiven Technologien
