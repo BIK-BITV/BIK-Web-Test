@@ -6,7 +6,7 @@ include::include/attributes.adoc[]
 
 Wenn Informations-und Kommunikationstechnologie (IKT) – hier: ein Webangebot – Dokumentation bereitstellt, 
 dann soll diese Dokumentation auch vorhandene Barrierefreiheits-Funktionen bzw Einstellungen auflisten und deren Nutzung erklären.
-Dazu gehören zum Beispiel 
+Dazu gehören zum Beispiel:
 
 * Vorlesefunktionen
 * Funktionen zum Einstellen individueller Farbschemata (z. B. ein Hochkontrastmodus)
