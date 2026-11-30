@@ -8,7 +8,7 @@ Wenn das Webangebot ein elektronischer Programmführer (EPG) ist, so muss bei de
 
 == Warum wird das geprüft?
 
-Hinweise auf verfügbare Barrierefreiheitsfunktionen im elektronischen Programmführer helfen Menschen, die diese brauchen, bei der Auswahl von für sie geeigneten Medien, bevor diese Medien geladen werden oder der Zugang zu ihnen gekauft wird.
+Hinweise auf verfügbare Barrierefreiheits-Funktionen im elektronischen Programmführer helfen Menschen, die diese Barrierefreiheits-Funktionen brauchen, bei der Auswahl von für sie geeigneten Medien, bevor diese Medien geladen werden oder der Zugang zu ihnen gekauft wird.
 
 == Wie wird das geprüft?
 === 1. Anwendbarkeit des Prüfschritts
