@@ -40,7 +40,7 @@ Inhalte, die nicht die Nutzung des Webangebots selbst betreffen, gelten hierbei 
 . Duch Navigieren zu Einstellungen, Hilfeseiten, Supportseiten o.ä. prüfen, ob das Webangebot technische Dokumentation bereithält. 
 . Prüfen, ob des Webangebot Barrierefreiheits-Funktionen oder -Eigenschaften bietet.
 . Werden diese in der Dokumentation aufgelistet bzw. erklärt? Die Dokumentation kann dabei auf der Webseite zur Verfügung gestellt werden 
-oder separat verfügbar sein. 
+oder über einen Link auf einer offizielle Seite des Anbieters. 
 
 === 3. Hinweise
 ==== 3.1 Was ist Dokumentation zur Nutzung von IKT?
