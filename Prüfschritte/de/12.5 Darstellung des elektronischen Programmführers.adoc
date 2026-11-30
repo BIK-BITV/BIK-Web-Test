@@ -12,7 +12,6 @@ in der Darstelung der Medien angezeigt werden, ohne dass die Medien erst aktivie
 
 Wenn schon auf der Medien-Darstellung des elektronischen Programmführers die verfügbaren Barrierefreiheits-Funktionen
 angezeigt werden, ermöglicht dies Menschen, die bestimmte Funktionen brauchen, erheblich die Auswahl geeigneter Medien.
-In der Darstellung der Medien vor dem Aktivieren ist schneller zu erfassen, ob bestimmte Funktionen überhaupt geboten werden.
 Das Aktivieren von Medien ist häufig mit Kosten oder Hürden wie Anmelden usw. verbunden. Wäre erst beim Abspielen des Mediums ersichtlich, ob benötigte Barrierefreiheits-Funktionen vorhanden sind, ist das Risiko groß, das Nutzende für sie unpassende Medien aufgerufen oder sogar bezahlt haben.
 
 == Wie wird das geprüft?
