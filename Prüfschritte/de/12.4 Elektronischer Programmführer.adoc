@@ -13,7 +13,7 @@ Hinweise auf verfügbare Barrierefreiheits-Funktionen im elektronischen Programm
 == Wie wird das geprüft?
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar auf elektonische Programmführer öffentlich rechtlicher oder privater Mediatheken, die auf ihren Übersichtsseiten eine größere Anzahl von Medien für Download oder Streaming auflisten.
+Der Prüfschritt ist anwendbar auf elektronische Programmführer öffentlich rechtlicher oder privater Mediatheken, die auf ihren Übersichtsseiten eine größere Anzahl von Medien für Download oder Streaming auflisten.
 
 === 2. Prüfung
 1. Medien aufrufen gei denen Untertitelung, Audiodeskription, geprochene Untertitel oder Gebärdensprachdolmetschung vorhanden sind.
