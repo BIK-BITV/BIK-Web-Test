@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot ein elektronischer Programmführer (EPG) ist, so muss bei den gelisteten Nedien Informationen zur Verfügbarkeit von Untertiteln, Audiodeskription, gesprochenen Untertiteln und Gebärdensprachdolmetschung enthalten.
+Wenn das Webangebot ein elektronischer Programmführer (EPG) ist, so muss bei den gelisteten Medien die Verfügbarkeit von Untertiteln, Audiodeskription, gesprochenen Untertiteln und Gebärdensprachdolmetschung angezeigt werden.
 
 == Warum wird das geprüft?
 
