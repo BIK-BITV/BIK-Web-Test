@@ -6,12 +6,14 @@ include::include/attributes.adoc[]
 
 Wenn das Webangebot ein elektronischer Programmführer (EPG) ist, so muss bei den gelisteten Medien 
 die Verfügbarkeit von jeweils vorhandenen Barrierefreiheits-Funktionen wie Untertitel, Audiodeskription, gesprochene Untertitel oder Gebärdensprachdolmetschung 
-in der Medien-Übersicht angezeigt werden ohne dass die Medien erst aufgerufen werden müssen.
+in der Medien-Übersicht angezeigt werden, ohne dass die Medien aktiviert werden müssen (ohne dass z.B. ein Video abgespielt wird).
 
 == Warum wird das geprüft?
 
-Wenn schon auf der Übersicht des elektronischen Programmführers die verfügbaren Barrierefreiheits-Funktionen
-angezeigt werden, erleichtert dies Menschen, die bestimmte Funktionen brauchen, erheblich die Auswahl geeigneter Medien.
+Wenn schon auf der Medien-Darstellung des elektronischen Programmführers die verfügbaren Barrierefreiheits-Funktionen
+angezeigt werden, ermöglicht dies Menschen, die bestimmte Funktionen brauchen, erheblich die Auswahl geeigneter Medien.
+In der Darstellung der Medien vor dem Aktivieren ist schneller zu erfassen, ob bestimmte Funktionen überhaupt geboten werden.
+Das Aktivieren von Medien ist häufig mit Kosten oder Hürden wie Anmelden usw. verbunden. Wäre erst beim Abspielen des Mediums ersichtlich, ob benötigte Barrierefreiheits-Funktionen vorhanden sind, ist das Risiko groß, das Nutzende für sie unpassende Medien aufgerufen oder sogar bezahlt haben.
 
 == Wie wird das geprüft?
 
