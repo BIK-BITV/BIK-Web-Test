@@ -4,11 +4,14 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-tbd
+Wenn das Webangebot ein elektronischer Programmführer (EPG) ist, so muss bei den gelisteten Medien 
+die Verfügbarkeit von jeweils vorhandenen Barrierefreiheits-Funktionen wie Untertitel, Audiodeskription, gesprochene Untertitel oder Gebärdensprachdolmetschung 
+in der Medien-Übersicht angezeigt werden ohne dass die Medien erst aufgerufen werden müssen.
 
 == Warum wird das geprüft?
 
-tbd
+Wenn schon auf der Übersicht des elektronischen Programmführers die verfügbaren Barrierefreiheits-Funktionen
+angezeigt werden, erleichtert dies Menschen, die bestimmte Funktionen brauchen, erheblich die Auswahl geeigneter Medien.
 
 == Wie wird das geprüft?
 
