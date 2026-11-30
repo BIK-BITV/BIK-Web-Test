@@ -37,9 +37,8 @@ Inhalte, die nicht die Nutzung des Webangebots selbst betreffen, gelten hierbei 
 
 === 2. Prüfung
 
-. Duch Navigieren zu Einstellungen, Hilfeseiten, Supportseiten o.ä. prüfen, ob das EWebangebot technische Dokumentation bereithält. 
-Dazu zählt auch die Erklärung zur Barrierefreiheit.
-. Prüfen, ob des Webangebot Barrierefreiheits-Funktionen oder -Eigenschaften bietet
+. Duch Navigieren zu Einstellungen, Hilfeseiten, Supportseiten o.ä. prüfen, ob das Webangebot technische Dokumentation bereithält. 
+. Prüfen, ob des Webangebot Barrierefreiheits-Funktionen oder -Eigenschaften bietet.
 . Werden diese in der Dokumentation aufgelistet bzw. erklärt? Die Dokumentation kann dabei auf der Webseite zur Verfügung gestellt werden 
 oder separat verfügbar sein. 
 
