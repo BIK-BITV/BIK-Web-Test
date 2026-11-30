@@ -17,7 +17,7 @@ Der Prüfschritt ist anwendbar auf elektronische Programmführer öffentlich rec
 
 === 2. Prüfung
 1. Im elektronischen Programmführer Medien aufrufen, bei denen Untertitelung, Audiodeskription, gesprochene Untertitel oder Gebärdensprachdolmetschung vorhanden sind. Dies ist zum Beispiel häufiger bei Nachrichtensendungen der Fall.
-2. Prüfen, ob die vorhandenen Barrierefreiheits-Funktionen der Medien auf der Übersichtssseite zugänglich angezeigt werden. Geschieht dies allein durch konventionelle Symbole, muss auch geprüft werden, ob für diese zugängliche (also programmatisch ermittelbare) Namen bzw. Beschreibungen ausgegeben werden. Dies kann über die Prüfung der Screenreader-Ausgabe oder eine Inspektion des Quellcodes geschehen. Kürzel wie UT (Untertitel) AD (Audiodeskription) oder DGS (Deutsche Gebärdensprache) können im Kontext einer Medienlistung als ausreichend verständlich eingestuft werden.
+2. Prüfen, ob die vorhandenen Barrierefreiheits-Funktionen der Medien zugänglich angezeigt werden. Geschieht dies allein durch konventionelle Symbole, muss auch geprüft werden, ob für diese zugängliche (also programmatisch ermittelbare) Namen bzw. Beschreibungen ausgegeben werden. Dies kann über die Prüfung der Screenreader-Ausgabe oder eine Inspektion des Quellcodes geschehen. Kürzel wie UT (Untertitel) AD (Audiodeskription) oder DGS (Deutsche Gebärdensprache) können im Kontext einer Medienlistung als ausreichend verständlich eingestuft werden.
 
 === 3. Bewertung
 ==== Erfüllt
@@ -29,6 +29,11 @@ Der Prüfschritt ist anwendbar auf elektronische Programmführer öffentlich rec
 Zurzeit keine.
 
 == Einordnung des Prüfschritts
+
+=== Abgrenzung zu Prüfschritt 12.5 Darstellung des elektronischen Proframmführers
+
+In diesem Prüfschritt wird eprüft, ob vorhandene Barrierefreiheits-Funktionen von Medien im elektronischen Proframmführer überhaupt zugänglich angezeigt werden.
+Im Prüfschritt 12.5 Darstellung des elektronischen Proframmführers wird geprüft, ob diese Anzeige ohne Aufruf der Medien schon verfügbar ist, in der Regel in einer Auflistung von Medien.
 
 === Einordnung des Prüfschritts nach EN 301 549 V4.1.1
 
