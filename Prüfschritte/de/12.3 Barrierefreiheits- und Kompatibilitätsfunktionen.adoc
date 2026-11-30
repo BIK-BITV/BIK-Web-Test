@@ -16,7 +16,7 @@ Zu Barrierefreiheits-Funktionen bzw. Einstellungen gehören zum Beispiel:
 * Hinweise über verfügbare Tastaturkurzbefehle oder deren Anpassung
 * Hinweise auf die vorausgesetzte technische Umgebung fürs einwandfreie Funktionieren des Angebots
 * Hinweise zu besonderen Bedienungsarten für die Tastaturbedienung, z.B. spezielle Tastenkombinationen bei Nutzung von assistiven Technologien
-* Hinweise zur (möglicherweise eingeschränkten) Kompatibilität mit assistiven Technologien
+* Hinweise auf die (möglicherweise eingeschränkte) Kompatibilität mit assistiven Technologien
 
 == Warum wird das geprüft?
 
