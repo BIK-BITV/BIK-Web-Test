@@ -5,14 +5,17 @@ include::include/attributes.adoc[]
 == Was wird geprüft?
 
 Wenn Informations-und Kommunikationstechnologie (IKT) – hier: ein Webangebot – Dokumentation bereitstellt, 
-dann soll diese Dokumentation auch vorhandene Barrierefreiheits-Funktionen bzw Einstellungen auflisten und deren Nutzung erklären.
+dann soll diese Dokumentation auch vorhandene Barrierefreiheits-Funktionen bzw Einstellungen auflisten, deren Nutzung erklären, und 
 Dazu gehören zum Beispiel:
 
 * Vorlesefunktionen
 * Informationen in Leichter Sprache oder Gebärdensprache
 * Funktionen zum Einstellen individueller Farbschemata (z. B. ein Hochkontrastmodus)
+* Funktionen zur Anpassung von Textgrößen oder Textabständen
 * Hinweise über verfügbare Tastaturkurzbefehle oder deren Anpassung
+* Funktionen für eine deutlichere Darstellung des Mauszeigers oder des Tastaturfokus
 * Hinweise auf die vorausgesetzte technische Umgebung fürs einwandfreie Funktionieren des Angebots
+* Besondere Bedienungsarten für die Tastaturbedienung, z.B. spezielle Tastenkombinationen bei Nutzung von assistiven Technologien
 * Informationen zur (möglicherweise eingeschränkten) Kompatibilität mit assistiven Technologien
 
 == Warum wird das geprüft?
@@ -32,22 +35,11 @@ Die Erklärung zur Barrierefreiheit gilt als Teil der technischen Dokumentation 
 
 === 2. Prüfung
 
-Barrierefreiheits-Funktionen oder -Eigenschaften des Angebots 
-sollen in der Dokumentation aufgelistet und erklärt werden. 
-Die Dokumentation kann dabei auf der Webseite zur Verfügung gestellt werden 
+. Duch Navigieren zu Einstellungen, Hilfeseiten, Supportseiten o.ä. prüfen, ob das EWebangebot technische Dokumentation bereithält. 
+Dazu zählt auch die Erklärung zur Barrierefreiheit.
+. Prüfen, ob des Webangebot Barrierefreiheits-Funktionen oder -Eigenschaften bietet
+. Werden diese in der Dokumentation aufgelistet bzw. erklärt? Die Dokumentation kann dabei auf der Webseite zur Verfügung gestellt werden 
 oder separat verfügbar sein. 
-Zu finden ist die Dokumentation z. B. über ein Menü "Einstelungen", auf Hilfeseiten 
-bzw. in Support-Bereichen, oder in der Erklärung zur Barrierefreiheit.
-
-Typische Barrierefreiheits-Funktionen oder -Eigenschaften sind zum Beispiel:
-
-* Vorlesefunktion
-* Informationen in Leichter Sprache oder Gebärdensprache
-* Funktionen zur Einstellung individueller Farbschemata 
-* Funktionen für eine deutlichere Darstellung des Mauszeigers oder des Tastaturfokus
-* Funktionen zur Anpassung von Textgrößen oder Textabständen
-* Besondere Bedienungsarten für die Tastaturbedienung, z.B. spezielle Tastenkombinationen bei Nutzung von assistiven Technologien
-* Hinweise auf unterstützte Umgebungen, falls es Einschränkungen bei der Nutzbarkeit mit assistiven Technologien gibt
 
 === 3. Hinweise
 ==== 3.1 Was ist Dokumentation zur Nutzung von IKT?
@@ -74,11 +66,11 @@ müssen sie nicht explizit in der Erklärung zur Barrierefreiheit dokumentiert s
 
 === 4. Bewertung
 ==== Nicht anwendbar
-* Es gibt keine Dokumentation zur Nutzung der IKT als Teil des Angebots
+* Es gibt keine Dokumentation zur Nutzung der IKT als Teil des Angebots oder über Verlinkung zu Seiten des Anbieters
 * Es gibt keine Barrierefreiheitsfunktionen, die als Teil der Dokumentation erläutert werden müssten
 
 ==== Nicht erfüllt
-* Eine technische Dokumentation des Angebots ist vorhanden und es gibt Barrierefreiheits-Funktionen oder -Eigenschaften des Angebots. Diese werden in der Dokumentation nicht erfasst und erklärt (etwa Tastaturkurzbefehle oder Hinweise zur Nutzung mit Hilfsmitteln).
+* Eine technische Dokumentation des Angebots ist vorhanden und es gibt Barrierefreiheits-Funktionen oder -Eigenschaften des Angebots. Diese werden in der Dokumentation nicht erfasst bzw. erklärt, und es gibt keine Hinweise zum Support, der bei Fragen helfen könnte.
 
 == Quellen
 * Zurzeit keine Quellen. 
