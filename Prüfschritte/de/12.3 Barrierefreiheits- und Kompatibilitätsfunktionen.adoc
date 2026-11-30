@@ -11,12 +11,12 @@ Zu Barrierefreiheits-Funktionen bzw. Einstellungen gehören zum Beispiel:
 
 * Vorlesefunktionen
 * Informationen in Leichter Sprache oder Gebärdensprache
-* Funktionen zum Einstellen individueller Farbschemata (z. B. ein mittels CSS umgesetzter Hochkontrastmodus)
-* Funktionen zur Anpassung von Textgrößen oder Textabständen
+* Einstellungen für individuelle Farbschemata (z. B. ein mittels CSS umgesetzter Hochkontrastmodus)
+* Einstellungen zur Anpassung von Textgrößen oder Textabständen
 * Hinweise über verfügbare Tastaturkurzbefehle oder deren Anpassung
 * Hinweise auf die vorausgesetzte technische Umgebung fürs einwandfreie Funktionieren des Angebots
-* Besondere Bedienungsarten für die Tastaturbedienung, z.B. spezielle Tastenkombinationen bei Nutzung von assistiven Technologien
-* Informationen zur (möglicherweise eingeschränkten) Kompatibilität mit assistiven Technologien
+* Hinweise zu besonderen Bedienungsarten für die Tastaturbedienung, z.B. spezielle Tastenkombinationen bei Nutzung von assistiven Technologien
+* Hinweise zur (möglicherweise eingeschränkten) Kompatibilität mit assistiven Technologien
 
 == Warum wird das geprüft?
 
