@@ -9,8 +9,8 @@ dann soll diese Dokumentation auch vorhandene Barrierefreiheits-Funktionen bzw E
 Dazu gehören zum Beispiel:
 
 * Vorlesefunktionen
-* Funktionen zum Einstellen individueller Farbschemata (z. B. ein Hochkontrastmodus)
 * Informationen in Leichter Sprache oder Gebärdensprache
+* Funktionen zum Einstellen individueller Farbschemata (z. B. ein Hochkontrastmodus)
 * Hinweise über verfügbare Tastaturkurzbefehle oder deren Anpassung
 * Hinweise auf die vorausgesetzte technische Umgebung fürs einwandfreie Funktionieren des Angebots
 * Informationen zur (möglicherweise eingeschränkten) Kompatibilität mit assistiven Technologien
