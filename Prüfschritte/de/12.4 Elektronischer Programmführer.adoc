@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot ein elektronischer Programmführer (EPG) ist, so muss bei den gelisteten Medien die Verfügbarkeit von jeweils vorhandenen Barrierefreiheits-Funktionen wie Untertitel, Audiodeskription, gesprochene Untertitel oder Gebärdensprachdolmetschung angezeigt werden. 
+Wenn das Webangebot ein elektronischer Programmführer (EPG) ist, so muss bei den gelisteten Medien die Verfügbarkeit von jeweils vorhandenen Barrierefreiheits-Funktionen wie Untertitel, Audiodeskription, gesprochene Untertitel oder Gebärdensprachdolmetschung angezeigt werden. Streaming-Portale öffentlicher oder privater Anbieter gelten als elektronische Programmführer.
 
 == Warum wird das geprüft?
 
