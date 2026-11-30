@@ -51,7 +51,7 @@ Der Prüfschritt bezieht sich auf Dokumentation zur Nutzung von IKT, also nicht 
 * Hiinweise zur Änderung von Login- oder Nutzerprofildaten
 * Einstellungen zu Anpassung von Anwendungsmenüs
 * Auflistungen von Tastaturkurzbefehlen bzw. Einstellungen zum Anpassen von Tastaturkurzbefehlen
-* Hinweise auf unterstützte technische Umgebungen, etwa bei Intranets (z. B. "Dieses Angebot ist optimiert für Browser [Produktname] und Screenreader [Produktname]"
+* Hinweise auf unterstützte technische Umgebungen, etwa bei Intranets (z. B. "Dieses Angebot ist optimiert für Browser [Produktname] und Screenreader [Produktname]")
 
 ==== 3.2 Welche Barrierefreiheits-Funktionen müssen dokumentiert sein?
 
