@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn Informations-und Kommunikationstechnologie (IKT) – hier: ein Webangebot – im Webangebot selbst oder auf einer offiziellen Seite des Anbeiters Dokumentation bereitstellt, 
+Wenn Informations-und Kommunikationstechnologie (IKT) – hier: ein Webangebot – im Webangebot selbst oder auf einer offiziellen Seite des Anbieters Dokumentation bereitstellt, 
 dann soll diese Dokumentation auch vorhandene Barrierefreiheits-Funktionen bzw. Einstellungen auflisten, deren Nutzung erklären, und auf Support-Möglichkeiten verweisen.
 
 Zu Barrierefreiheits-Funktionen bzw. Einstellungen gehören zum Beispiel:
