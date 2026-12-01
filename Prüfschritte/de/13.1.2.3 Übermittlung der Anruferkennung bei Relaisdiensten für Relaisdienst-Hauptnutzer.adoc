@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-tbd
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation zu unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es die Anruferidentifikatoren der primären Nutzer von Vermittlungsdiensten bei deren Kommunikationsaufbau an die sekundären Nutzer weiterleiten, es sei denn, das Gerät des anrufenden Nutzers ist auf den anonymen Kommunikationsmodus eingestellt.
 
 == Warum wird das geprüft?
 
