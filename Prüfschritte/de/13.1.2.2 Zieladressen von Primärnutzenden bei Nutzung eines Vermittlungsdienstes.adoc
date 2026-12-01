@@ -1,9 +1,9 @@
-= Prüfschritt 13.1.2.2 Zieladresse des Primärnutzers bei Nutzung eines Vermittlungsdienstes
+= Prüfschritt 13.1.2.2 Zieladressen von Primärnutzenden bei Nutzung eines Vermittlungsdienstes
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
 == Was wird geprüft?
-Wenn das Webangebot dazu dient, die Einbindung von Vermittlungsdiensten (Relays-Services) in die Kommunikation zu unterstützen und eine Funktion zum Aufruf von Vermittlungsdiensten enthält, müssen diese Vermittlungsdienst-Funktionen die Zieladressen verwenden, die den Primärnutzern von ihren Kommunikationssystemen zugewiesen wurden.
+Wenn das Webangebot dazu dient, die Einbindung von Vermittlungsdiensten (Relays-Services) in die Kommunikation zu unterstützen und eine Funktion zum Aufruf von Vermittlungsdiensten enthält, müssen diese Vermittlungsdienst-Funktionen die Zieladressen verwenden, die den Primärnutzenden von ihren Kommunikationssystemen zugewiesen wurden.
 
 == Warum wird das geprüft?
 
@@ -16,12 +16,12 @@ Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und 
 
 === 2. Prüfung
 1. Vermittlungsdienst aktivieren
-2. Überprüfen, ob die Kommunikation über den Vermittlungsdienst an die Zieladresse des Primärnutzers geleitet wird
+2. Überprüfen, ob die Kommunikation über den Vermittlungsdienst an die Zieladresse der Primärnutzenden geleitet wird
 
 === 3. Bewertung
 ==== Erfüllt
 
-* Die Kommunikation über den Vermittlungsdienst verwendet die Zieladresse des Primärnutzenden, der den Dienst braucht.
+* Die Kommunikation über den Vermittlungsdienst verwendet die Zieladresse der Primärnutzenden, die den Dienst brauchen.
 
 == Quellen
 
