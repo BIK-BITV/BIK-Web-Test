@@ -1,4 +1,4 @@
-= Prüfschritt 13.1.2.2 Zieladresse des Hauptnutzers bei Nutzung eines Relaisdienstes
+= Prüfschritt 13.1.2.2 Zieladresse des Primärnutzers bei Nutzung eines Vermittlungsdienstes
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
