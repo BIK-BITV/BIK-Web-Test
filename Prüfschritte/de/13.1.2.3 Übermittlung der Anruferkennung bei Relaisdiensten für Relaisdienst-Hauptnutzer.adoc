@@ -1,14 +1,14 @@
-= Prüfschritt 13.1.2.3 Übermittlung der Anruferkennung bei Relaisdiensten für Relaisdienst-Hauptnutzer
+= Prüfschritt 13.1.2.3 Übermittlung der Anruferkennung bei Vermittlungsdiensten für primäre Vermittlungsdienst-Nutzende
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation zu unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es die Anruferidentifikatoren der primären Nutzer von Vermittlungsdiensten bei deren Kommunikationsaufbau an die sekundären Nutzer weiterleiten, es sei denn, das Gerät des anrufenden Nutzers ist auf den anonymen Kommunikationsmodus eingestellt.
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation zu unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es die Anruferidentifikatoren der primären Nutzenden von Vermittlungsdiensten bei deren Kommunikationsaufbau an die sekundären Nutzenden weiterleiten, es sei denn, das Gerät des anrufenden Nutzenden ist auf den anonymen Kommunikationsmodus eingestellt.
 
 == Warum wird das geprüft?
 
-tbd
+Sekundäre Teilnehmer müssen die Anruferidentifikatoren von Primär-Nutzenden von Vermittlungsdiensten erhalten, damit ihre Antworten bei den richtigen Adressaten landen - es sein denn Primär-Nutzende wollen anonym bleiben.
 
 == Wie wird das geprüft?
 
