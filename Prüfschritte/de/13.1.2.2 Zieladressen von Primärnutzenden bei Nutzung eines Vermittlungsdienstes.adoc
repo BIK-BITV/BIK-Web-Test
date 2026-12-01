@@ -3,7 +3,7 @@ include::include/author.adoc[]
 include::include/attributes.adoc[]
 
 == Was wird geprüft?
-Wenn das Webangebot dazu dient, die Einbindung von Vermittlungsdiensten (Relays-Services) in die Kommunikation zu unterstützen und eine Funktion zum Aufruf von Vermittlungsdiensten enthält, müssen diese Vermittlungsdienst-Funktionen die Zieladressen verwenden, die den Primärnutzenden von ihren Kommunikationssystemen zugewiesen wurden.
+Wenn das Webangebot dazu dient, die Einbindung von Vermittlungsdiensten (Relay-Services) in die Kommunikation zu unterstützen und eine Funktion zum Aufruf von Vermittlungsdiensten enthält, müssen diese Vermittlungsdienst-Funktionen die Zieladressen verwenden, die den Primärnutzenden von ihren Kommunikationssystemen zugewiesen wurden.
 
 == Warum wird das geprüft?
 
