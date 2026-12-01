@@ -3,20 +3,29 @@ include::include/author.adoc[]
 include::include/attributes.adoc[]
 
 == Was wird geprüft?
-
-tbd
+Wenn das Webangebot dazu dient, die Einbindung von Relay-Diensten in die Kommunikation zu unterstützen, und Relay-Dienst-Aufruffunktionen enthält oder selbst solche Funktionen darstellt, müssen diese Relay-Dienst-Aufruffunktionen die Zieladressen verwenden, die den Primärnutzern von ihren Kommunikationssystemen zugewiesen wurden.
 
 == Warum wird das geprüft?
 
-tbd
+Nutzende, die auf Relay-Dienste angewiesen sind, müssen über ihre Zieladresse adressierbar sein.
 
 == Wie wird das geprüft?
+=== 1. Anwendbarkeit des Prüfschritts
 
-tbd
+Der Prüfschritt ist anwendbar, wen des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Relay-Diensten in die Kommunikation zu unterstützt.
 
-== Quellen?
+=== 2. Prüfung
+Relay-Dienst aktivieren und überprüfen ob die Kommunikation über den Relay-Dienst an die Zieladresse des Primärnutzers geleitet wird.
 
-tbd
+=== 
+=== 3. Bewertung
+==== Erfüllt
+
+Die Relay-Kommunikation verwendet die Zieladresse des Primärnutzenden, der den Relaydienst braucht.
+
+== Quellen
+
+* https://www.etsi.org/deliver/etsi_es/202900_202999/202975/02.01.01_60/es_202975v020101p.pdf[ETSI ES 202 975 V2.1.1 (2015-09) Requirements for relay services]
 
 == Einordnung des Prüfschritts
 
