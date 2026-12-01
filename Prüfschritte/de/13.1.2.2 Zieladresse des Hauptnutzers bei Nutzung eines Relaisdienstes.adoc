@@ -12,7 +12,7 @@ Nutzende, die auf Relay-Dienste angewiesen sind, müssen über ihre Zieladresse 
 == Wie wird das geprüft?
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wen des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Relay-Diensten in die Kommunikation zu unterstützt.
+Der Prüfschritt ist anwendbar, wen des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Relay-Diensten in die Kommunikation unterstützt.
 
 === 2. Prüfung
 Relay-Dienst aktivieren und überprüfen ob die Kommunikation über den Relay-Dienst an die Zieladresse des Primärnutzers geleitet wird.
