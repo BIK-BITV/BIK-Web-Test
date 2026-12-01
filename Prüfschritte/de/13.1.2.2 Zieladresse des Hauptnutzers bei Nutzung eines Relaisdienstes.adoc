@@ -15,7 +15,8 @@ Nutzende, die auf Relay-Dienste angewiesen sind, müssen über ihre Zieladresse 
 Der Prüfschritt ist anwendbar, wen des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Relay-Diensten in die Kommunikation unterstützt.
 
 === 2. Prüfung
-Relay-Dienst aktivieren und überprüfen ob die Kommunikation über den Relay-Dienst an die Zieladresse des Primärnutzers geleitet wird.
+1. Relay-Dienst aktivieren
+2. Überprüfen, ob die Kommunikation über den Relay-Dienst an die Zieladresse des Primärnutzers geleitet wird
 
 === 3. Bewertung
 ==== Erfüllt
