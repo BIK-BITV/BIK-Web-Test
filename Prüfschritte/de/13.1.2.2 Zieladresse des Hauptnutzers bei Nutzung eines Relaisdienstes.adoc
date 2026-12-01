@@ -17,7 +17,6 @@ Der Prüfschritt ist anwendbar, wen des Webangebot Zwei-Wege-Kommunikation und d
 === 2. Prüfung
 Relay-Dienst aktivieren und überprüfen ob die Kommunikation über den Relay-Dienst an die Zieladresse des Primärnutzers geleitet wird.
 
-=== 
 === 3. Bewertung
 ==== Erfüllt
 
