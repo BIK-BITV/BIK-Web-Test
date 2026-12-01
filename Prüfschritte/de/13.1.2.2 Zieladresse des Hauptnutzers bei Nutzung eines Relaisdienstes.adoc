@@ -3,25 +3,25 @@ include::include/author.adoc[]
 include::include/attributes.adoc[]
 
 == Was wird geprüft?
-Wenn das Webangebot dazu dient, die Einbindung von Relay-Diensten in die Kommunikation zu unterstützen, und Relay-Dienst-Aufruffunktionen enthält oder selbst solche Funktionen darstellt, müssen diese Relay-Dienst-Aufruffunktionen die Zieladressen verwenden, die den Primärnutzern von ihren Kommunikationssystemen zugewiesen wurden.
+Wenn das Webangebot dazu dient, die Einbindung von Vermittlungsdiensten (Relays-Services) in die Kommunikation zu unterstützen und eine Funktion zum Aufruf von Vermittlungsdiensten enthält, müssen diese Vermittlungsdienst-Funktionen die Zieladressen verwenden, die den Primärnutzern von ihren Kommunikationssystemen zugewiesen wurden.
 
 == Warum wird das geprüft?
 
-Nutzende, die auf Relay-Dienste angewiesen sind, müssen über ihre Zieladresse adressierbar sein.
+Nutzende, die auf Vermittlungsdienste angewiesen sind, müssen über ihre Zieladresse adressierbar sein.
 
 == Wie wird das geprüft?
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Relay-Diensten in die Kommunikation unterstützt.
+Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
 
 === 2. Prüfung
-1. Relay-Dienst aktivieren
-2. Überprüfen, ob die Kommunikation über den Relay-Dienst an die Zieladresse des Primärnutzers geleitet wird
+1. Vermittlungsdienst aktivieren
+2. Überprüfen, ob die Kommunikation über den Vermittlungsdienst an die Zieladresse des Primärnutzers geleitet wird
 
 === 3. Bewertung
 ==== Erfüllt
 
-* Die Relay-Kommunikation verwendet die Zieladresse des Primärnutzenden, der den Relaydienst braucht.
+* Die Kommunikation über den Vermittlungsdienst verwendet die Zieladresse des Primärnutzenden, der den Dienst braucht.
 
 == Quellen
 
