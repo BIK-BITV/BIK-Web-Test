@@ -20,7 +20,7 @@ Relay-Dienst aktivieren und überprüfen ob die Kommunikation über den Relay-Di
 === 3. Bewertung
 ==== Erfüllt
 
-Die Relay-Kommunikation verwendet die Zieladresse des Primärnutzenden, der den Relaydienst braucht.
+* Die Relay-Kommunikation verwendet die Zieladresse des Primärnutzenden, der den Relaydienst braucht.
 
 == Quellen
 
