@@ -12,7 +12,9 @@ Sekundäre Teilnehmer müssen die Anruferidentifikatoren von Primär-Nutzenden v
 
 == Wie wird das geprüft?
 
-=== 1, Anwendbarkeit des Prüfschritts
+=== 1. Anwendbarkeit des Prüfschritts
+
+Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
 
 === 2. Prüfung
 
