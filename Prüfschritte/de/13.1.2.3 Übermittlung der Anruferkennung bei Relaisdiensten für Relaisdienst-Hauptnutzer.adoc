@@ -32,7 +32,7 @@ genutzt werden kann und ob die Anrufer-ID von Client 1 in der eingehenden Kommun
 === 3. Bewertung
 ==== Erfüllt
 
-Prüfungen unter Punkt 3, 5 und 9 sind alle erfüllt.
+* Prüfungen unter Punkt 3, 5 und 9 sind alle erfüllt.
 
 == Quellen
 
