@@ -11,6 +11,10 @@ Menschen, die Vermittlungsdienste nutzen, sollen diese Form der Kommunikation im
 
 == Wie wird das geprüft?
 
+=== 1. Anwendbarkeit des Prüfschritts
+
+Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
+
 === 2. Prüfung
 1. Es wird eine Verbindung von Client 1 zum Client 2 aufgebaut, wobei über eine Nutzeraktion angezeigt wird, dass der Vermittlungsdienst in der
 Kommunikation gebraucht wird.
