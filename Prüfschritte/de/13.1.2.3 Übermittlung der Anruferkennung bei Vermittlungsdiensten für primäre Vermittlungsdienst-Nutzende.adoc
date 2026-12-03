@@ -18,7 +18,7 @@ Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und 
 
 === 2. Prüfung
 
-1. Teilnehmer 1 (primäre Nutzende) wird in den nicht-anonymen Kommunikationsmodus versetzt.
+1. Der Client 1 (primäre Nutzende) wird in den nicht-anonymen Kommunikationsmodus versetzt.
 2. Es wird eine Verbindung über das zu testende Webangebot von Client 1 zu Client C2 aufgebaut.
 3. Prüfen, ob der angegebene Verbindungsdienst (Relay-Dienst) in der Kommunikation enthalten ist und
 genutzt werden kann und ob die Anrufer-ID von Client 1 in der eingehenden Kommunikation bei Client 2 angezeigt wird.
