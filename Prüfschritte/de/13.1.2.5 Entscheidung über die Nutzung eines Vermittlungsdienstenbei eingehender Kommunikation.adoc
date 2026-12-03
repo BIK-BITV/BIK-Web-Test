@@ -1,4 +1,4 @@
-= Prüfschritt 13.1.2.5 Entscheidung über die Nutzung eines Verbindungsdienstes bei eingehender Kommunikation
+= Prüfschritt 13.1.2.5 Entscheidung über die Nutzung eines Vermittlungsdiensten bei eingehender Kommunikation
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
@@ -22,11 +22,11 @@ Kommunikation gebraucht wird.
 3. Die Verbindung wird beendet.
 4. Es wird eine Verbindung vom Client 2 zu Client 1 aufgebaut, wobei über eine Nutzeraktion an Client 1 gewählt wird, dass der Vermittlungsdienst in der
 Kommunikation nicht gewünscht ist.
-5. Prüfen, ob die Kommunikation zwischen Client 1 und Client 2 ohne Verbindungsdienst auf Basis gemeinsamer Medien möglich ist.
+5. Prüfen, ob die Kommunikation zwischen Client 1 und Client 2 ohne Vermittlungsdienst auf Basis gemeinsamer Medien möglich ist.
 
 === 3. Hinweise
 
-Wenn verschiedene Verbindungsdienste verfügbar sind, sollte der Test für jeden dieser Dienste separat durchgeführt werden.
+Wenn verschiedene Vermittlungsdienste verfügbar sind, sollte der Test für jeden dieser Dienste separat durchgeführt werden.
 
 === 4. Bewertung
 ==== Erfüllt
