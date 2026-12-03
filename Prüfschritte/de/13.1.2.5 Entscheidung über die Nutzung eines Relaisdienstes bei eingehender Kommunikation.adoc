@@ -22,7 +22,7 @@ Kommunikation gebraucht wird.
 3. Die Verbindung wird beendet.
 4. Es wird eine Verbindung vom Client 2 zu Client 1 aufgebaut, wobei über eine Nutzeraktion an Client 1 gewählt wird, dass der Vermittlungsdienst in der
 Kommunikation nicht gewünscht ist.
-5. Prüfen, ob die Kommunikation zwischen CLient 1 und Client 2 ohne Verbindungsdienst auf Basis gemeinsamer Medien möglich ist.
+5. Prüfen, ob die Kommunikation zwischen Client 1 und Client 2 ohne Verbindungsdienst auf Basis gemeinsamer Medien möglich ist.
 
 === 3. Hinweise
 
