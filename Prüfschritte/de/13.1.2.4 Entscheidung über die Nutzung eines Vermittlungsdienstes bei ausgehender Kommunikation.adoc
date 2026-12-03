@@ -21,7 +21,7 @@ Kommunikation gewünscht wird.
 2. Prüfen, ob der angegebene Vermittlungsdienst verfügbar ist und von Client 2 genutzt werden kann.
 3. Die Verbindung wird beendet.
 4. Es wird eine Verbindung vom Client 1 zu Client 2 aufgebaut, wobei an Client 1 über eine Nutzeraktion gewählt wird, dass der Vermittlungsdienst in der
-Kommunikation nicht gewünscht ist.
+Kommunikation nicht gewünscht wird.
 5. Prüfen, ob die Kommunikation zwischen Client 1 und Client 2 ohne Vermittlungsdienst auf Basis gemeinsamer Medien möglich ist.
 
 === 3. Hinweise
