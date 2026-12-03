@@ -30,7 +30,8 @@ Wenn verschiedene Verbindungsdienste verfügbar sind, sollte der Test für jeden
 
 === 4. Bewertung
 ==== Erfüllt
-* Prüfung 2 und und 5 sind erfüllt.
+
+* Prüfungen unter Punkt 2 und 5 sind erfüllt.
 
 == Quellen
 
