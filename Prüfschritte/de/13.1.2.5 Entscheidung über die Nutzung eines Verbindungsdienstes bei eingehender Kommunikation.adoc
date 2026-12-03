@@ -1,4 +1,4 @@
-= Prüfschritt 13.1.2.5 Entscheidung über die Nutzung eines Relaisdienstes bei eingehender Kommunikation
+= Prüfschritt 13.1.2.5 Entscheidung über die Nutzung eines Verbindungsdienstes bei eingehender Kommunikation
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
