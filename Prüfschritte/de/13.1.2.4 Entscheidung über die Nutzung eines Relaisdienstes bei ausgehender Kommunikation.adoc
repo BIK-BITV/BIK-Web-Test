@@ -4,15 +4,25 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-tbd
+Wenn das Webangebot dazu dient, die Einbindung von Vermittlungsdiensten in die Kommunikation zu unterstützen, Funktionen zum Aufruf von Vermittlungsdiensten enthält, oder selbst solche Funktionen umsetzt, muss es Funktionen bereitstellen, die es dem primären Nutzenden ermöglichen, durch eine Benutzeraktion zum Zeitpunkt der Einleitung einer ausgehenden Kommunikation zu entscheiden, ob ein Vermittlungsdienst bei dieser Kommunikation in Anspruch genommen werden soll oder nicht. 
 
 == Warum wird das geprüft?
-
-tbd
+Menschen, die Vermittlungsdienste nutzen, sollen diese Form der Kommunikation im Webangebot fallweise selbst auswählen oder auch nicht auswählen können. Der Wunsch, Verbindungsdienste fallweise nicht zu nutzen, könnte z. B. relevant sein, wenn zwei Gebärdensprachnutzende sich zwischendurch ohne Dolmetscher verständigen wollen, auch im Kontext einer Kommunikation, die Verbindungsdienste grundsätzlich anbietet.
 
 == Wie wird das geprüft?
 
-tbd
+=== 2. Prüfung
+1. Es wird eine Verbindung von Client 1 zum Client 2 aufgebaut, wobei über eine Nutzeraktion angezeigt wird, dass der Vermittlungsdienst in der
+Kommunikation gebraucht wird.
+2. Prüfen, ob der angegebene Vermittlungsdienst verfügbar ist und von Client 2 genutzt werden kann.
+3. Die Verbindung wird beendet.
+4. Es wird eine Verbindung vom Client 1 zu Client 2 aufgebaut, wobei über eine Nutzeraktion angezeigt wird, dass der Vermittlungsdienst in der
+Kommunikation nicht gewünscht ist.
+5. Prüfen, ob die Kommunikation zwischen CLient 1 und Client 2 ohne Verbindungsdienst auf Basis gemeinsamer Medien möglich ist.
+
+=== 3. Hinweise
+
+Wenn verschiedene Verbindungsdienste verfügbar sind, sollte der Test für jeden dieser Dienste separat durchgeführt werden.
 
 == Quellen?
 
