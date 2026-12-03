@@ -28,9 +28,9 @@ Kommunikation nicht gewünscht ist.
 
 Wenn verschiedene Verbindungsdienste verfügbar sind, sollte der Test für jeden dieser Dienste separat durchgeführt werden.
 
-== Quellen?
+== Quellen
 
-tbd
+* https://www.etsi.org/deliver/etsi_es/202900_202999/202975/02.01.01_60/es_202975v020101p.pdf[ETSI ES 202 975 V2.1.1 (2015-09) Requirements for relay services]
 
 == Einordnung des Prüfschritts
 
