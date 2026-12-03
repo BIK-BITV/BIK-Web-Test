@@ -1,4 +1,4 @@
-= Prüfschritt 13.1.2.4 Entscheidung über die Nutzung eines Verbindungsdienstes bei ausgehender Kommunikation
+= Prüfschritt 13.1.2.4 Entscheidung über die Nutzung eines Vermittlungsdiensten bei ausgehender Kommunikation
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
