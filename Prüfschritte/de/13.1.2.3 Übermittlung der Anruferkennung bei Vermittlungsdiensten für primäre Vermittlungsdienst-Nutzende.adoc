@@ -25,7 +25,7 @@ genutzt werden kann und ob die Anrufer-ID von Client 1 in der eingehenden Kommun
 4. Die Verbindung wird beendet, und Client 2 nutzt die Anrufer-ID von Client 1 als Zieladresse, um eine Kommunikation mit Client 1 zu initiieren.
 5. Prüfen, ob die Verbindung mit Client 1 hergestellt wird und ob ein Verbindungsdienst in der Kommunikation aufgerufen wird oder aufgerufen werden kann, abhängig von den Optionen für Client 1.
 6. Die Verbindung wird beendet.
-7. Client 1 wird auf die Option "anonyme Kommunikation" eingestellt, sofern diese Einstellung im Webangebot verfügbar ist. Ist dies der Fall, folgen Schritte 8 und 9,
+7. Client 1 wird auf die Option "anonyme Kommunikation" eingestellt, sofern diese Einstellung im Webangebot verfügbar ist. Falls ja, folgen Schritte 8 und 9.
 8. Es wird eine Verbindung von Client 1 zu Client 2 aufgebaut, wobei angegeben wird, dass ein Verbindungsdienst in der Kommunikation gewünscht wird.
 9. Prüfen, ob in Client 2 keine Anrufer-ID angezeigt wird.
 
