@@ -24,7 +24,7 @@ Der Prüfschritt wird hier nur angewendet, wenn für die Nutzung des Webangebots
 
 . Wird die Webangebot zusammen mit zusätzliche Hardware genutzt?
 
-. Ist der Zustand physische Umschalter an der Hardware mit zwei oder drei Positionen taktil oder akustisch ermittelbar?
+. Wenn ja, prüfen ob der Zustand physische Umschalter an der Hardware mit zwei oder drei Positionen taktil oder akustisch ermittelbar ist.
 
 === 3. Hinweise
 
