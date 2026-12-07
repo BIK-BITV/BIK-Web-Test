@@ -1,10 +1,10 @@
-= Prüfschritt 13.1.3.3 Unterstützung von Vermittlungsdiensten bei IKT-basierten Konferenzen
+= Prüfschritt 13.1.3.3 Unterstützung von Vermittlungsdiensten in Online-Konferenzen
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt, muss es die Teilnahme von Primärnutzenden in KOnferenzen unterstützen. Primärnutzende dien Menschen, die zur Teilnahme auf Vermittlungsdienste etwa Sprach- oder Gebärdensprachdolmentscher oder auf automatische Dienste zu Generierung von Sprache aus Echtzeit-Texteingaben oder von Echtzeit-Text aus gesprochener Sprache angewiesen sind.
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt, muss es die Teilnahme von Primärnutzenden in Online-Konferenzen unterstützen. Primärnutzende dien Menschen, die zur Teilnahme auf Vermittlungsdienste etwa Sprach- oder Gebärdensprachdolmentscher oder auf automatische Dienste zu Generierung von Sprache aus Echtzeit-Texteingaben oder von Echtzeit-Text aus gesprochener Sprache angewiesen sind.
 
 == Warum wird das geprüft?
 
