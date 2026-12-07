@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-tbd
+Wenn IKT dazu dient, die Einbindung von Relay-Diensten in die Kommunikation zu unterstützen, und Relay-Dienst-Aufruffunktionen enthält oder selbst solche Funktionen darstellt, müssen diese Relay-Dienst-Aufruffunktionen die Durchleitung von Medien ermöglichen, die nicht im Umwandlungresulat verwendet werden, aber von den Kommunikations-Clients der primären und sekundären Nutzer aktiviert werden.
 
 == Warum wird das geprüft?
 
