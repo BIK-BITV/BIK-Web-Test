@@ -1,4 +1,4 @@
-= Prüfschritt 13.1.2.6 Anforderung eines Relaisdienstes durch den Hauptnutzer bei Notrufen
+= Prüfschritt 13.1.2.6 Anforderung eines Vermittlungssdienstes durch Primär-Nutzende bei Notrufen
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
