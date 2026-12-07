@@ -10,7 +10,7 @@ Beispiele:
 * Ein Sprachdolmetscher spricht deutlich die schlecht verständliche oder Fremdsprache von Primärnutzenden. Sekundäre Nutzende haben die Möglichkeit, wahlweise gleichzeitig den Ausgangston von Primärnutzenden zu hören.
 * Eine automatischer Vermittlungsdienst generiert eine Echtzeit-Sprachausgabe von Teilnehmenden, die Echtzeit-Texteingabe nutzen. Andere Teilnehmende haben die Möglichkeit, darüber hinaus auch die Echtzeit-Texteingabe der Primärnutzenden zu sehen.
 * Ein Gebärdensprachdolmetscher gibt die Gebärdensprachäußerungen von gehörlosen Nutzenden als gesprochene Sprache wieder. Andere Teilnehmende haben die Möglichkeit, zeitgleich das Videobild gebärdender Teilnehmender zu sehen.
-* Ein Gebärdensprachdolmetscher setzt die sprachlichen Äußerungen von Teilnehmenden in Gebärdensprache um. Primäre Nutzende haben die Möglichkeit, zeitgleich das Videobild der jeweiligen Teilnehmenden zu sehen.
+* Ein Gebärdensprachdolmetscher setzt die gesprochenen Äußerungen von Teilnehmenden in Gebärdensprache um. Primäre Nutzende haben die Möglichkeit, zeitgleich das Videobild der jeweiligen Teilnehmenden zu sehen.
 
 == Warum wird das geprüft?
 Teilnehmende in der zwei-Wege-Kommunikation haben oft einen Vorteil, neben dem Resultat der Umwandlung durch einen Vermittlungsdienst auch die Ausgangsmedien der Umwandlung wahrzunehmen. So transportiert eine schlecht verständliche Stimme neben der inhaltlichen Information, die vom Vermittlungsdienst gedolmetscht wird, auch andere Qualitäten: sie kann etwa zeigen, ob Teilnehmende fragend oder fordernd sprechen, sich freuen oder sich aufregen. Für gehörlose Teilnehmende kann neben dem Videobild des Gebärdensprachdolmetschers das Mundbild und die Gestik der jeweils Sprechenden zusätzliche Informationen liefern.
