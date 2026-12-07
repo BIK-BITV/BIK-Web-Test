@@ -31,7 +31,7 @@ Wenn verschiedene Vermittlungsdienste verfügbar sind, sollte der Test für jede
 === 4. Bewertung
 ==== Erfüllt
 
-* Prüfungen unter Punkt 2 und 5 sind erfüllt.
+* Teilnehmende haben bei ausgehender Kommunikation die Wahl, ob sie einen Vermittlungsdienst in Anspruch nehmen oder nicht.
 
 == Quellen
 
