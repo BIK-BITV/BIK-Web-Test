@@ -8,7 +8,7 @@ Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in der Kommunikati
 
 == Warum wird das geprüft?
 
-Menschen mit Behinderungen, die im Kontext der Anforderungen an Vermittlungsdienste als Primärnutzende bezeichnet werden, müssen für die Teilnahme an Konferenzen in der Lage sein, Vermittlungsdienste anzufragen und die Kommunikation über sie dann erfolgreich durchzuführen.
+Menschen mit Behinderungen, die auf Vermittlungsdienste angewiesen sind, müssen für die Teilnahme an Konferenzen in der Lage sein, diese Dienste anzufragen und die Kommunikation über sie dann erfolgreich durchzuführen.
 
 == Wie wird das geprüft?
 === 1. Anwendbarkeit des Prüfschritts
