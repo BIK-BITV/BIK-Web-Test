@@ -20,10 +20,10 @@ Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und 
 
 1. Der Client 1 (primäre Nutzende) wird in den nicht-anonymen Kommunikationsmodus versetzt.
 2. Es wird eine Verbindung über das zu testende Webangebot von Client 1 zu Client C2 aufgebaut.
-3. Prüfen, ob der angegebene Verbindungsdienst (Relay-Dienst) in der Kommunikation enthalten ist und
+3. Prüfen, ob der angegebene Vermittlungsdienst in der Kommunikation enthalten ist und
 genutzt werden kann und ob die Anrufer-ID von Client 1 in der eingehenden Kommunikation bei Client 2 angezeigt wird.
 4. Die Verbindung wird beendet, und Client 2 nutzt die Anrufer-ID von Client 1 als Zieladresse, um eine Kommunikation mit Client 1 zu initiieren.
-5. Prüfen, ob die Verbindung mit Client 1 hergestellt wird und ob ein Verbindungsdienst in der Kommunikation aufgerufen wird oder aufgerufen werden kann, abhängig von den Optionen für Client 1.
+5. Prüfen, ob die Verbindung mit Client 1 hergestellt wird und ob ein Vermittlungsdienst in der Kommunikation aufgerufen wird oder aufgerufen werden kann, abhängig von den Optionen für Client 1.
 6. Die Verbindung wird beendet.
 7. Client 1 wird auf die Option "anonyme Kommunikation" eingestellt, sofern diese Einstellung im Webangebot verfügbar ist. Falls ja, folgen Schritte 8 und 9.
 8. Es wird eine Verbindung von Client 1 zu Client 2 aufgebaut, wobei angegeben wird, dass ein Verbindungsdienst in der Kommunikation gewünscht wird.
@@ -32,7 +32,7 @@ genutzt werden kann und ob die Anrufer-ID von Client 1 in der eingehenden Kommun
 === 3. Bewertung
 ==== Erfüllt
 
-* Prüfungen unter Punkt 3, 5 und 9 sind alle erfüllt.
+* In der Kommunikation wird die Anrufer-ID an die anderen Teilnehmenden weitergeleitet, es sein denn, Teilnehmende wählen die anonyme Kommunikation.
 
 == Quellen
 
