@@ -25,7 +25,7 @@ Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und 
 . Es wird geprüft, ob neben der Umwandlung durch Vermittlungsdienste auch die Ausgangsmedien durchgeleitet werden bzw. je nach Einstellung durchgeleitet werden können.
 
 === 3. Hinweise
-. Es ist empfehlenswert, dass Teilnehmende in der Kommunikation mit Vermittlungsdiensten in ihren Einstellungen selbst wählen können, ob die Ausgangsmedien der Umwandlung auch durchgeleitet werden.
+. Es ist empfehlenswert, dass Teilnehmende in der Kommunikation mit Vermittlungsdiensten in ihren Einstellungen selbst wählen können, ob die Ausgangsmedien der Umwandlung durchgeleitet werden.
 
 === 4. Bewertung
 ==== Erfüllt
