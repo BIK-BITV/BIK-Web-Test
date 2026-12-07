@@ -15,16 +15,19 @@ Menschen mit Behinderungen, die auf Vermittlungsdienste angewiesen sind, müssen
 Das Webangebot unterstützt die Einbeziehung von Vermittlungsdiensten in der Zwei-Wege-Kommunikation.
 
 === 2. Prüfung
-. Primärnutzende (bzw. Prüfende, die diese Rolle übernehmen) fordern vor Beginn der Konferenz einen Vermittlungsdienst an und bittet diesen, sich mit der Konferenz zu vebinden.
+. Primärnutzende (bzw. Prüfende, die diese Rolle übernehmen) fordern vor Beginn der Online-Konferenz einen Vermittlungsdienst an und bittet diesen, sich mit der Konferenz zu vebinden.
 . Der Vermittlungsdienst verbindet sich mit der Konferenz.
-. Primärnutzende verbinden Kommunikations-Client 1 mit der Konferenz.
-. Für Primärnutzende und Vermittlungsdienst erforderliche Medienkanäle werdne über das Konferenzsystem oder direkt etabliert.
-. Prüfen, ob Primärnutzende über den Vermittlungsdienst die Inhalte der Konferenz wahrnwehmen und selbst aktiv über Beiträge teilnehmen können.
+. Primärnutzende  (bzw. Prüfende, die diese Rolle übernehmen) verbinden ihren Kommunikations-Client 1 mit der Konferenz.
+. Für Primärnutzende und Vermittlungsdienst erforderliche Medienkanäle werden über das Konferenzsystem oder direkt etabliert.
+. Prüfen, ob Primärnutzende über den Vermittlungsdienst die Inhalte der Konferenz wahrnehmen und selbst aktiv über Beiträge teilnehmen können.
+
+=== 3. Hinweise
+Es geht in diesem Prüfschritt nicht um die Bewertung der Qualität des jeweiligen Vermittlungsdienstes, sondern darum, ob dieser angefragt, etabliert und genutzt werden kann.
 
 === 3. Bewertung
 ==== Erfüllt
 
-* Primärnutzende können Vermittlungsdieste für die TZeilnahme an Konferenzen anfragen und etablieren und mit ihrer Hilfe Konferenzinhallte wahrnehmen und sich aktiv an der Konferenz beteiligen.
+* Primärnutzende können Vermittlungsdienste für die Teilnahme an Online-Konferenzen anfragen und etablieren, und unterstützt durch diese Dienste Konferenzinhalte wahrnehmen und sich aktiv beteiligen.
 
 == Quellen?
 
