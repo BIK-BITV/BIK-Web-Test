@@ -1,4 +1,4 @@
-= Prüfschritt 13.1.3.4 Unterstützung durch einen Relaisdienst bei von Notrufabfragestellen eingeleiteten Notrufen
+= Prüfschritt 13.1.3.4 Vermittlungsdienst-Unterstützung bei von Notrufzentralen ausgelösten Notrufen
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
