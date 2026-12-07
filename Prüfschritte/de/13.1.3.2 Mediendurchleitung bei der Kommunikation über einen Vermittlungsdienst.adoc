@@ -7,10 +7,10 @@ include::include/attributes.adoc[]
 Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, müssen diese Vermittlungsdienst-Aufruffunktionen die Durchleitung von Medien ermöglichen, die nicht im Umwandlungresulat verwendet werden, aber von den Kommunikations-Clients der primären und sekundären Nutzer aktiviert werden.
 Beispiele: 
 
-* Ein Sprachdolmetscher spricht deutlich die schlecht verständliche oder Fremdsprache eines Primärnutzenden. Sekundäre Nutzende haben die Möglichkeit, wahlweise gleichzeitig den Ausgangston des Primärnutzenden zu hören.
-* Eine automatischer Vermittlungsdienst generiert eine Echtzeit-Sprachausgabe von Teilnehmenden, die Echtzeit-Texteingabe nutzen. Andere Teilnehmer haben die Möglichkeit, darüber hinaus auch die Echtzeit-Texteingabe des Primärnutzenden zu sehen.
-* Ein Gebärdensprachdolmetschender gibt die Gebärden-Äußerungen eines gehörlosen Nutzenden als Sprache wieder. Andere Teilnehmer haben die Möglichkeit, zeitgleich das Videobild des gebärdenden Teilnehmenden zu sehen.
-* Ein Gebärdensprachdolmetschender setzt die sprachlichen Äußerungen von Teilnehmenden in Gebärdensprache um. Primäre Nutzende haben die Möglichkeit, zeitgleich den Ton der jeweiligen Teilnehmenden zu hören.
+* Ein Sprachdolmetscher spricht deutlich die schlecht verständliche oder Fremdsprache von Primärnutzenden. Sekundäre Nutzende haben die Möglichkeit, wahlweise gleichzeitig den Ausgangston von Primärnutzenden zu hören.
+* Eine automatischer Vermittlungsdienst generiert eine Echtzeit-Sprachausgabe von Teilnehmenden, die Echtzeit-Texteingabe nutzen. Andere Teilnehmende haben die Möglichkeit, darüber hinaus auch die Echtzeit-Texteingabe der Primärnutzenden zu sehen.
+* Ein Gebärdensprachdolmetscher gibt die Gebärden-Äußerungen von gehörlosen Nutzenden als Sprache wieder. Andere Teilnehmende haben die Möglichkeit, zeitgleich das Videobild gebärdender Teilnehmender zu sehen.
+* Ein Gebärdensprachdolmetscher setzt die sprachlichen Äußerungen von Teilnehmenden in Gebärdensprache um. Primäre Nutzende haben die Möglichkeit, zeitgleich den Ton der jeweiligen Teilnehmenden zu hören.
 
 == Warum wird das geprüft?
 Teilnehmende in der zwei-Wege-Kommunikation haben oft einen Vorteil, neben dem Resultat der Umwandlung durch einen Vermittlungsdienst auch die Ausgangsmedien der Umwandlung wahrzunehmen. So transportiert eine schlecht verständliche Stimme neben der inhaltlichen Information, die vom Vermittlungsdienst gedolmetscht wird, auch andere Qualitäten: sie kann etwa zeigen, ob Teilnehmende fragend oder fordernd sprechen, sich freuen oder sich aufregen. 
