@@ -4,11 +4,11 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es die Anruferidentifikatoren (Anrufer-ID) der primären Nutzenden von Vermittlungsdiensten bei deren Kommunikationsaufbau an die sekundären Nutzenden weiterleiten, es sei denn, das Gerät des anrufenden Nutzenden ist auf den anonymen Kommunikationsmodus eingestellt.
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es die Anruferidentifikatoren (Anrufer-ID) der Primärnutzenden von Vermittlungsdiensten bei deren Kommunikationsaufbau an die sekundären Nutzenden weiterleiten, es sei denn, das Gerät des anrufenden Nutzenden ist auf den anonymen Kommunikationsmodus eingestellt.
 
 == Warum wird das geprüft?
 
-Sekundäre Teilnehmer sollen die Anrufer-ID von Primär-Nutzenden von Vermittlungsdiensten sehen können, damit deutlich ist, wer sich äußert - es sein denn, Primär-Nutzende wollen anonym bleiben. Dann soll die Anrufer-ID nicht angezeigt werden.
+Sekundäre Nutzende sollen die Anrufer-ID von Primärnutzenden von Vermittlungsdiensten sehen können, damit deutlich ist, wer sich äußert - es sein denn, Primärnutzende wollen anonym bleiben. Dann soll die Anrufer-ID nicht angezeigt werden.
 
 == Wie wird das geprüft?
 
@@ -18,7 +18,7 @@ Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und 
 
 === 2. Prüfung
 
-1. Der Client 1 (primäre Nutzende) wird in den nicht-anonymen Kommunikationsmodus versetzt.
+1. Der Client 1 (Primärenutzende) wird in den nicht-anonymen Kommunikationsmodus versetzt.
 2. Es wird eine Verbindung über das zu testende Webangebot von Client 1 zu Client C2 aufgebaut.
 3. Prüfen, ob der angegebene Vermittlungsdienst in der Kommunikation enthalten ist und
 genutzt werden kann und ob die Anrufer-ID von Client 1 in der eingehenden Kommunikation bei Client 2 angezeigt wird.
