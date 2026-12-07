@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in der Kommunikation unterstützt, muss es die Teilnahme von Primärnutzenden in Online-Konferenzen unterstützen. Primärnutzende dien Menschen, die zur Teilnahme auf Vermittlungsdienste etwa Sprach- oder Gebärdensprachdolmentscher oder auf automatische Dienste zu Generierung von Sprache aus Echtzeit-Texteingaben oder von Echtzeit-Text aus gesprochener Sprache angewiesen sind.
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in der Kommunikation unterstützt, muss es die Teilnahme von Primärnutzenden in Online-Konferenzen unterstützen. Primärnutzende sind Menschen, die zur KOmmunikationsteilnahme auf Vermittlungsdienste etwa Sprach- oder Gebärdensprachdolmentscher oder auf automatische Dienste zu Generierung von Sprache aus Echtzeit-Texteingaben oder von Echtzeit-Text aus gesprochener Sprache angewiesen sind.
 
 == Warum wird das geprüft?
 
