@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation zu unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es die Anruferidentifikatoren (Anrufer-ID) der primären Nutzenden von Vermittlungsdiensten bei deren Kommunikationsaufbau an die sekundären Nutzenden weiterleiten, es sei denn, das Gerät des anrufenden Nutzenden ist auf den anonymen Kommunikationsmodus eingestellt.
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es die Anruferidentifikatoren (Anrufer-ID) der primären Nutzenden von Vermittlungsdiensten bei deren Kommunikationsaufbau an die sekundären Nutzenden weiterleiten, es sei denn, das Gerät des anrufenden Nutzenden ist auf den anonymen Kommunikationsmodus eingestellt.
 
 == Warum wird das geprüft?
 
