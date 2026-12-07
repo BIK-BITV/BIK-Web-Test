@@ -13,6 +13,7 @@ tbd
 == Wie wird das geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
+Der Prüfschritt ist anwendbar, denn das Webangebot Zwei-Wege-Kommunikation bietet,  Vermittlungsdienste in der Kommunikation unterstützt, und eine Notrufzentrale verfügbar ist.
 
 === 2. Prüfung
 1. Es wird eine Notfallkommunikationssitzung unter Verwendung des von Client 1 (Primär-Nutzende)
