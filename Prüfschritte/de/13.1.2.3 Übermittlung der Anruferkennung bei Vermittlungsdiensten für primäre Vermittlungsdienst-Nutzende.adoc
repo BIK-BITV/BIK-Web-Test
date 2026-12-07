@@ -32,7 +32,7 @@ genutzt werden kann und ob die Anrufer-ID von Client 1 in der eingehenden Kommun
 === 3. Bewertung
 ==== Erfüllt
 
-* In der Kommunikation wird die Anrufer-ID an die anderen Teilnehmenden weitergeleitet, es sein denn, Teilnehmende wählen die anonyme Kommunikation.
+* In der Kommunikation wird die Anrufer-ID an die anderen Teilnehmenden weitergeleitet, es sein denn, Teilnehmende wählen die anonyme Kommunikation, falls diese Option vorhanden ist.
 
 == Quellen
 
