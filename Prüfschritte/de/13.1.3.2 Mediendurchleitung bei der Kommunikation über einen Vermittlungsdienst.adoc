@@ -30,7 +30,7 @@ Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und 
 === 4. Bewertung
 ==== Erfüllt
 
-* Neben der Umwandlung durch die Vermittlungsdienst sind auch die Ausgangsmedien der Umwandlung für Teilnehmende verfügbar - im besten Fall ist deren Anzeige für Teilnehmede konfigurierbar.
+* Neben dem Resultat der Umwandlung durch Vermittlungsdienste sind auch die Ausgangsmedien der Umwandlung für Teilnehmende verfügbar - im besten Fall ist deren Anzeige für Teilnehmede konfigurierbar.
 
 == Quellen?
 
