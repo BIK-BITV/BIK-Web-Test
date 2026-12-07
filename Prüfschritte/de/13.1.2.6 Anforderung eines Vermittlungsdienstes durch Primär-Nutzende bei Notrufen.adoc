@@ -27,7 +27,7 @@ Die Aufruffunkionen für Vermittlungsdienste sollten die Einbindung von Notrufze
 === 4. Bewertung
 ==== Erfüllt
 
-Die Prüfungen in Punkt 2 und 3 sind erfolgreich.
+* Primär-Nutzende können über Vermittlungsdienste erfolgreich Notrufe auslösen.
 
 == Quellen
 
