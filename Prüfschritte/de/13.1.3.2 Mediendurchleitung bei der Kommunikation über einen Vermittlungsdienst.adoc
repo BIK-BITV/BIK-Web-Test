@@ -13,7 +13,7 @@ Beispiele:
 * Ein Gebärdensprachdolmetschender setzt die sprachlichen Äußerungen von Teilnehmenden in Gebärdensprache um. Primäre Nutzende haben die Möglichkeit, zeitgleich den Ton der jeweiligen Teilnehmenden zu hören.
 
 == Warum wird das geprüft?
-Teilnehmende in der zwei-Wege-Kommunikation haben oft einen Vorteil, neben dem Resultat der Umwandlung durch einen Vermittlungsdienst auch die Ausgangsmedien der Umwandlung wahrzunehmen. So transportiert eine schlecht verständliche Stimme neben der inhaltlichen Information, die vom Vermittlungsdienst gedolmentscht wird, auch andere Qualitäten: sie kann etwa zeigen, ob ein Teilnehmer fragend oder fordernd spricht, sich freut oder sich aufregt. 
+Teilnehmende in der zwei-Wege-Kommunikation haben oft einen Vorteil, neben dem Resultat der Umwandlung durch einen Vermittlungsdienst auch die Ausgangsmedien der Umwandlung wahrzunehmen. So transportiert eine schlecht verständliche Stimme neben der inhaltlichen Information, die vom Vermittlungsdienst gedolmetscht wird, auch andere Qualitäten: sie kann etwa zeigen, ob ein Teilnehmer fragend oder fordernd spricht, sich freut oder sich aufregt. 
 
 == Wie wird das geprüft?
 
