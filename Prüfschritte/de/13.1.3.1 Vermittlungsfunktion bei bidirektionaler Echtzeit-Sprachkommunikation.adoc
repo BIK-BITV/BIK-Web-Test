@@ -26,9 +26,13 @@ Der Prüfschritt ist andwendbar, denn das Webangebot Vermittlungsdienste unterst
 * Binden Anbieter automatische Vermittlungsdienste wie Text-zu-Sprache-Konvertierung oder Gebärdensprach-Avatare ein, sollten diese von ausreichender Qualität bezogen auf jeweils verfügbare technische Standards sein und somit eine verständliche Kommunikation zwischen Teilnehmenden gewährleisten. Für die Bewertung ausreichender Qualität liegen ggf. keine quantifizierbaren Kriterien vor. Fehlen solche Kriterien, ist zu bewerten, ob Mängel in der Übersetzung gravierend, also sinnentstellend sind oder lediglich Ungenauigkeiten enthalten, die Teilnehmende ggf. kompensieren können. Dazu gehören Rechschreibfehler, Mängel der Groß- und Kleinschreibung oder der Interpunktion, oder Fehler in der Vertextlichung schlecht verständlicher, ungewöhnlicher oder mundartlicher Ausdrücke.
 
 === 4. Bewertung
+==== Erfüllt
 
+Die Übersetzung des jeweiligen Vermittlungsdienstes zwischen den Modalitäten der primären und sekundären Teilnehmenden ist weitgehend korrekt und ermöglicht die beiderseitige Kommunikation.
 
-tbd
+==== Nicht erfüllt
+
+Die Übersetzung des jeweiligen Vermittlungsdienstes zwischen den Modalitäten der primären und sekundären Teilnehmenden funktioniert nicht oder enthält sinnentstellende Fehler, die Kommunikation ist nicht oder nur stark eingeschränkt möglich.
 
 == Quellen?
 
