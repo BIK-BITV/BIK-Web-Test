@@ -16,8 +16,21 @@ Beispiele:
 Teilnehmende in der zwei-Wege-Kommunikation haben oft einen Vorteil, neben dem Resultat der Umwandlung durch einen Vermittlungsdienst auch die Ausgangsmedien der Umwandlung wahrzunehmen. So transportiert eine schlecht verständliche Stimme neben der inhaltlichen Information, die vom Vermittlungsdienst gedolmetscht wird, auch andere Qualitäten: sie kann etwa zeigen, ob Teilnehmende fragend oder fordernd sprechen, sich freuen oder sich aufregen. Für gehörlose Teilnehmende kann neben dem Videobild des Gebärdensprachdolmetschers das Mundbild und die Gestik der jeweils Sprechenden zusätzliche Informationen liefern.
 
 == Wie wird das geprüft?
+=== 1. Anwendbarkeit des Prüfschritts
 
+Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und die Einbindung von Vermittlungsdiensten in die Kommunikation unterstützt.
 
+=== 2. Prüfung
+. Zwischen Client 1 und Client 2 wird eine Kommunikation mit Vermittlungsdienst etabliert.
+. Es wird geprüft, ob neben den Vermittlungsdiensten auch die Ausgangsmedien übertragen werden bzw. je nach Einstellung überttragen werden können.
+
+=== 3. Hinweise
+. Es ist empfehlenswert, dass Teilnehmende in der Kommunikation mit Vermittlungsdiensten in ihren Einstellungen selbst wählen können, ob die Ausgangsmedien der Umwandlung auch übertragen werden.
+
+=== 4. Bewertung
+==== Erfüllt
+
+* Neben der Umwandlung durch die Vermittlungsdienst sind auch die Ausgangsmedien der Umwandlung für Teilnehmende verfügbar - im besten Fall ist deren Anzeige für Teilnehmede konfigurierbar.
 
 == Quellen?
 
