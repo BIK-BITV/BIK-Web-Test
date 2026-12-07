@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es Funktionen bereitstellen, die es dem primären Nutzenden ermöglichen, durch eine Benutzeraktion zum Zeitpunkt der Einleitung einer ausgehenden Kommunikation zu entscheiden, ob ein Vermittlungsdienst bei dieser Kommunikation in Anspruch genommen werden soll oder nicht. 
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es Funktionen bereitstellen, die es dem Primärnutzenden ermöglichen, durch eine Benutzeraktion zum Zeitpunkt der Einleitung einer ausgehenden Kommunikation zu entscheiden, ob ein Vermittlungsdienst bei dieser Kommunikation in Anspruch genommen werden soll oder nicht. 
 
 == Warum wird das geprüft?
 Menschen, die Vermittlungsdienste nutzen, sollen, wenn sie im Webangebot eine ausgehende Kommunikation initiieren, die Nutzung eines Vermittlungsdienstes fallweise selbst auswählen oder auch nicht auswählen können. Der Wunsch, Vermittlungsdienste fallweise nicht zu nutzen, könnte z. B. relevant sein, wenn zwei Gebärdensprachnutzende sich zwischendurch ohne Dolmetscher verständigen wollen, auch im Kontext einer Kommunikation, die Verbindungsdienste grundsätzlich anbietet.
