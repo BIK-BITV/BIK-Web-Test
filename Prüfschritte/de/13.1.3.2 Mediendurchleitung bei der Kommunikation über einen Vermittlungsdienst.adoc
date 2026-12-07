@@ -7,9 +7,10 @@ include::include/attributes.adoc[]
 Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, müssen diese Vermittlungsdienst-Aufruffunktionen die Durchleitung von Medien ermöglichen, die nicht im Umwandlungresulat verwendet werden, aber von den Kommunikations-Clients der primären und sekundären Nutzer aktiviert werden.
 Beispiele: 
 
-* Ein Sprachdolmetscher spricht deutlich die schlecht verständliche oder Fremdsprache eines Primärnutzenden. Sekundäre Nutzende haben die Möglichkeit, wahlweise gleichzeitig den Ausgangston des Primärteilnehmenrs zu hören.
-* Eine automatischer Vermittlungsdienst generiert eine Echtzeit-Sprachausgabe von Teilnehmenden, die Echtzeit-Texteingabe nutzen. Sekundäre Nutzende haben die Möglichkeit, darüber hinaus auch die Echtzeit-Texteingabe zu sehen.
-* Ein Gebärdensprachdolmetschender gibt die Gebärdenäußerungen eines gehörlosen Nutzenden als Sprache wieder. Sekundäre Nutzende haben die Möglichkeit, zeitgleich das Videobild des gebärdenden Teilnehmenden zu sehen.
+* Ein Sprachdolmetscher spricht deutlich die schlecht verständliche oder Fremdsprache eines Primärnutzenden. Sekundäre Nutzende haben die Möglichkeit, wahlweise gleichzeitig den Ausgangston des Primärnutzenden zu hören.
+* Eine automatischer Vermittlungsdienst generiert eine Echtzeit-Sprachausgabe von Teilnehmenden, die Echtzeit-Texteingabe nutzen. Sekundäre Nutzende haben die Möglichkeit, darüber hinaus auch die Echtzeit-Texteingabe des Primärnutzenden zu sehen.
+* Ein Gebärdensprachdolmetschender gibt die Gebärden-Äußerungen eines gehörlosen Nutzenden als Sprache wieder. Sekundäre Nutzende haben die Möglichkeit, zeitgleich das Videobild des gebärdenden Teilnehmenden zu sehen.
+* Ein Gebärdensprachdolmetschender setzt die sprachlichen Äußerungen sekundärer Nutzender in Gebärdensprache um. Primäre Nutzende haben die Möglichkeit, zeitgleich den Ton der sekundären Nutzenden zu hören.
 
 == Warum wird das geprüft?
 
