@@ -1,0 +1,52 @@
+= Prüfschritt 13.1.3.1 Vermittlungsfunktion bei bidirektionaler Echtzeit-Sprachkommunikation
+include::include/author.adoc[]
+include::include/attributes.adoc[]
+
+== Was wird geprüft?
+
+tbd
+
+== Warum wird das geprüft?
+
+tbd
+
+== Wie wird das geprüft?
+=== 1. Anwendbarkeit des Prüfschritts
+
+Der Prüfschritt ist andwendbar, denn das Webangebot Vermittlungsdienste unterstützt.
+
+=== 2. Prüfung
+
+. Eine Verbindung zwischen Client 1 und Client 2 wird aufgebaut. wobei der Bedarf für einen Vermittlungsdienst angegeben wird.
+. Prüfen, ob der angegebeme Vermittlungsdienst die Kommunikation durch die Übersetzung zwischen den Modalitäten de Teilnehmenden oder Kommunikationsunteratützung ermöglicht.
+
+=== 3. Hinweis
+
+Sofern der genutzte Vermittlungsdienst nicht vom Webangebot selbst verantwortet wird oder verantwortet werden kann, müsste sich die Prüfung auf das grundlegende Funktionieren der Vermittlungsabläufe und nicht auf die Qualität der Vermittlung selbst beschränken.
+
+=== 4. Bewertung
+
+
+tbd
+
+== Quellen?
+
+tbd
+
+== Einordnung des Prüfschritts
+
+=== Einordnung des Prüfschritts nach EN 301 549 V4.1.1
+
+[.BLOCK_LANG_EN]
+==== 13.1.3.1 Relaying action in real-time bidirectional voice communication
+____
+[.BLOCK_LANG_EN]
+--
+Where ICT is, or includes, a relay service,
+the relay service shall allow primary users to participate in speech communication with secondary users by performing
+modality conversion or communication support functions according to the type and mode of operation of the relay
+service.
+--
+____
+
+
