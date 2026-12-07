@@ -4,15 +4,27 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-tbd
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt, muss es die Teilnahme von Primärnutzenden in KOnferenzen unterstützen. Primärnutzende dien Menschen, die zur Teilnahme auf Vermittlungsdienste etwa Sprach- oder Gebärdensprachdolmentscher oder auf automatische Dienste zu Generierung von Sprache aus Echtzeit-Texteingaben oder von Echtzeit-Text aus gesprochener Sprache angewiesen sind.
 
 == Warum wird das geprüft?
 
-tbd
+Menschen mit Behinderungen, die im Kontext der Anforderungen an Vermittlungsdienste als Primärnutzende bezeichnet werden, müssen für die Teilnahme an Konferenzen in der Lage sein, Vermittlungsdienste anzufragen und die Kommunikation über sie dann erfolgreich durchzuführen.
 
 == Wie wird das geprüft?
+=== 1. Anwendbarkeit des Prüfschritts
+Das Webangebot unterstützt die Einbeziehung von Vermittlungsdiensten in der Zwei-Wege-Kommunikation.
 
-tbd
+=== 2. Prüfung
+. Primärnutzende (bzw. Prüfende, die diese Rolle übernehmen) fordern vor Beginn der Konferenz einen Vermittlungsdienst an und bittet diesen, sich mit der Konferenz zu vebinden.
+. Der Vermittlungsdienst verbindet sich mti der Konferenz.
+. Primärnutzende verbinden Kommunikations-Client 1 mit der Konferenz.
+. Für Primärnutzende und Vermittlungsdienst erforderliche Medienkanäle werdne über das Konferenzsystem oder direkt etabliert.
+. Prüfen, ob Primärnutzende über den Vermittlungsdienst die Inhalte der Konferenz wahrnwehmen und selbst aktiv über Beiträge teilnehmen können.
+
+=== 3. Bewertung
+==== Erfüllt
+
+* Primärnutzende können Vermittlungsdieste für die TZeilnahme an Konferenzen anfragen und etablieren und mit ihrer Hilfe Konferenzinhallte wahrnehmen und sich aktiv an der Konferenz beteiligen.
 
 == Quellen?
 
