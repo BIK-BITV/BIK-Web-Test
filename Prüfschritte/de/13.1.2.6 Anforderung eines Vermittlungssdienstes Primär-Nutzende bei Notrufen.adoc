@@ -19,16 +19,17 @@ tbd
 und der Test-Notrufzentrale (PSAP) aufgebaut.
 2. Prüfen, ob die Funktionen im Webangebot zum Aufruf des Vermittlungsdienstes den Vermittlungsdienst
 und die Notfallkommunikation über eine Mehrparteien-Brücke aufrufen.
-3. Es ist zu überprüfen, ob der angegebene Vermittlungsdienst die Interaktion ermöglicht, indem er eine Konvertierung
+3. Prüfen, ob der angegebene Vermittlungsdienst die Interaktion ermöglicht, indem er eine Konvertierung
 zwischen den vom Vermittlungsdienst bereitgestellten Kommunikationsmodalitäten bereitstellt, und ob alle
 Teilnehmer die gesamte Kommunikation zwischen den Teilnehmern einsehen können.
-
-Übersetzt mit DeepL.com (kostenlose Version)
 
 === 3. Hinweise
 Die Aufruffunkionen für Vermittlungsdienste sollten die Einbindung von Notrufzentralen (PSAP: Public Service Access Points) in einer Mehrparteienbrücke ermöglichen, so wie im Standard ETSI ES 202 975 [i.6], clauses 6.5.1 spezifiziert.
 
-tbd
+=== 4. Bewertung
+==== Erfüllt
+
+Die Prüfungen in Punkt 2 und 3 sind erfolgreich.
 
 == Quellen?
 
