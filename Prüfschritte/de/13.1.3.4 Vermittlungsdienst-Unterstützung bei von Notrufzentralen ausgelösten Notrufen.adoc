@@ -4,11 +4,11 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-tbd
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt, soll der Vermittlungsdienst den Aufruf durch Notfallzentralen akzeptieren.
 
 == Warum wird das geprüft?
 
-tbd
+Wenn Notfallzentralen Notrufe auslösen, sollen diese Noitrufe auch Menschen erreichen, die bei der Kommunikation auf Vermittlungsdienste angewiesen sind.
 
 == Wie wird das geprüft?
 
