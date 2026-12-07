@@ -32,9 +32,9 @@ Der Prüfschritt ist anwendbar, wenn des Webangebot Zwei-Wege-Kommunikation und 
 
 * Neben dem Resultat der Umwandlung durch Vermittlungsdienste sind auch die Ausgangsmedien der Umwandlung für Teilnehmende verfügbar - im besten Fall ist deren Anzeige für Teilnehmede konfigurierbar.
 
-== Quellen?
+== Quellen
 
-tbd
+* https://www.etsi.org/deliver/etsi_es/202900_202999/202975/02.01.01_60/es_202975v020101p.pdf[ETSI ES 202 975 V2.1.1 (2015-09) Requirements for relay services]
 
 == Einordnung des Prüfschritts
 
