@@ -4,13 +4,16 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-tbd
+Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikation unterstützt und Funktionen zum Aufruf von Vermittlungsdiensten enthält oder selbst solche Funktionen darstellt, muss es auf Anfrage von Primär-Nutzenden Notrufe einleiten und durchführen und dafür den Vermittungsdienst aufrufen.
 
 == Warum wird das geprüft?
 
 tbd
 
 == Wie wird das geprüft?
+
+=== 3. Hinweise
+Die Aufruffunkionen für Vermittlungsdienste sollten die Einbindung von Notrufzentralen (PSAP: Public Service Access Points) in einem Drei-Teilnehmer-System ermöglichen, so wie im Standard ETSI ES 202 975 [i.6], clauses 6.5.1 spezifiziert.
 
 tbd
 
