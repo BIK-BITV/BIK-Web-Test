@@ -8,7 +8,7 @@ Wenn das Webangebot die Einbeziehung von Vermittlungsdiensten in die Kommunikati
 
 == Warum wird das geprüft?
 
-tbd
+Wen Webangebote Notrufe an Notrufzentralen ermöglichen, sollen auch Primär-Nutzende, die auf Vermittlungsdienste angewiesen sind, Notrufe machen können.
 
 == Wie wird das geprüft?
 
@@ -16,13 +16,10 @@ tbd
 Der Prüfschritt ist anwendbar, denn das Webangebot Zwei-Wege-Kommunikation bietet,  Vermittlungsdienste in der Kommunikation unterstützt, und eine Notrufzentrale verfügbar ist.
 
 === 2. Prüfung
-1. Es wird eine Notfallkommunikationssitzung unter Verwendung des von Client 1 (Primär-Nutzende)
-und der Test-Notrufzentrale (PSAP) aufgebaut.
-2. Prüfen, ob die Funktionen im Webangebot zum Aufruf des Vermittlungsdienstes den Vermittlungsdienst
-und die Notfallkommunikation über eine Mehrparteien-Brücke aufrufen.
-3. Prüfen, ob der angegebene Vermittlungsdienst die Interaktion ermöglicht, indem er eine Konvertierung
-zwischen den vom Vermittlungsdienst bereitgestellten Kommunikationsmodalitäten bereitstellt, und ob alle
-Teilnehmer die gesamte Kommunikation zwischen den Teilnehmern einsehen können.
+1. Es wird eine Notfallkommunikationssitzung unter Verwendung des von Client 1 (Primär-Nutzende) und der Test-Notrufzentrale (PSAP) aufgebaut.
+2. Prüfen, ob die Funktionen im Webangebot zum Aufruf des Vermittlungsdienstes den Vermittlungsdienst und die Notfallkommunikation über eine Mehrparteien-Brücke aufrufen.
+3. Prüfen, ob der angegebene Vermittlungsdienst die Interaktion ermöglicht, indem er eine Konvertierung zwischen den vom Vermittlungsdienst bereitgestellten Kommunikationsmodalitäten bereitstellt, 
+und ob alle Teilnehmer die gesamte Kommunikation zwischen den Teilnehmern einsehen können.
 
 === 3. Hinweise
 Die Aufruffunkionen für Vermittlungsdienste sollten die Einbindung von Notrufzentralen (PSAP: Public Service Access Points) in einer Mehrparteienbrücke ermöglichen, so wie im Standard ETSI ES 202 975 [i.6], clauses 6.5.1 spezifiziert.
