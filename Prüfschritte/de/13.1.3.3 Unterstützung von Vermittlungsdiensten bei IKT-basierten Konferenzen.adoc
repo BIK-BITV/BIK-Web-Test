@@ -1,4 +1,4 @@
-= Prüfschritt 13.1.3.3 Unterstützung von Relaisdiensten bei IKT-basierten Konferenzen
+= Prüfschritt 13.1.3.3 Unterstützung von Vermittlungsdiensten bei IKT-basierten Konferenzen
 include::include/author.adoc[]
 include::include/attributes.adoc[]
 
