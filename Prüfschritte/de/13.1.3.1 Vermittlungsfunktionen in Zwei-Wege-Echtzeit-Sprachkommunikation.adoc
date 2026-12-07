@@ -28,11 +28,11 @@ Der Prüfschritt ist anwendbar, denn das Webangebot in der Zwei-Wege-Echtzeit-Sp
 === 4. Bewertung
 ==== Erfüllt
 
-Die Übersetzung des jeweiligen Vermittlungsdienstes zwischen den Modalitäten primärer und sekundärer Nutzender ist weitgehend korrekt und ermöglicht die beiderseitige Kommunikation.
+* Die Übersetzung des jeweiligen Vermittlungsdienstes zwischen den Modalitäten primärer und sekundärer Nutzender ist weitgehend korrekt und ermöglicht die beiderseitige Kommunikation.
 
 ==== Nicht erfüllt
 
-Die Übersetzung des jeweiligen Vermittlungsdienstes zwischen den Modalitäten primärer und sekundärer Nutzender funktioniert nicht oder enthält sinnentstellende Fehler, die Kommunikation ist nicht oder nur stark eingeschränkt möglich.
+* Die Übersetzung des jeweiligen Vermittlungsdienstes zwischen den Modalitäten primärer und sekundärer Nutzender funktioniert nicht oder enthält sinnentstellende Fehler, die Kommunikation ist nicht oder nur stark eingeschränkt möglich.
 
 == Quellen?
 
