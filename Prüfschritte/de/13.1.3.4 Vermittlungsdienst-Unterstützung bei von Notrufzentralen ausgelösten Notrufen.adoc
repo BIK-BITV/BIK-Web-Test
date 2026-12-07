@@ -12,7 +12,17 @@ tbd
 
 == Wie wird das geprüft?
 
-tbd
+=== 1. Anwendbarkeit des Prüfschritts
+
+Der Prüfschritt ist anwendbar, denn das Webangebot Zwei-Wege-Kommunikation bietet, Vermittlungsdienste in der Kommunikation unterstützt, und Primärnutzende berechtigt und in der Lage sind, an Notfallkommunikation teilzuhaben und zudem eine Notrufzentrale verfügbar ist.
+
+=== 2. Prüfung
+. Eine Notrufkommunikationsitzung wird zwischen Kommunikations-Client 1 und der Notrufzentrale aufgebaut.
+. Auf automatischem oder manuellem Weg wird ermittelt, dass ein Vermittlungsdienst für die Kommunikation erforderlich ist.
+. Der Mitarbeiter der Notrufzentrale ruft den Vermittlungsdienst über eine Mehrparteien-Brücke auf.
+. Prüfen, ob der angeforderte Vermittlungsdienst (das Webangebot) die Interaktion ermöglicht, indem
+er die Umwandlung der Kommunikationsmodalitäten gewährleistet.
+Prüfen, ob alle Teilnehmer an allen Kommunikationen zwischen den Teilnehmern teilnehmen können.
 
 == Quellen?
 
