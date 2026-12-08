@@ -45,7 +45,7 @@ Die aktivierte Anschlagverzögerung bei Texteingabefeldern greift nicht.
 
 == Quellen
 
-* Zur Zeit keine Quellen.
+Zur Zeit keine Quellen.
 
 === Einordnung des Prüfschritts nach EN 301 549 V4.1.1
 
