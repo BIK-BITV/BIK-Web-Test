@@ -97,10 +97,10 @@ Bei Barrierefreiheitsfunktionen, für die dieser Prüfschritt nicht anwendbar is
 === 4. Bewertung
 
 ==== Erfüllt
-Die dokumentierte Barrierefreiheits-Funktion ist barrierefrei identifizierbar und aktivierbar.
+* Die dokumentierte Barrierefreiheits-Funktion ist barrierefrei identifizierbar und aktivierbar.
 
 ==== Nicht voll erfüllt
-Bedienelemente der Barrierefreiheitsfunktion 
+* Bedienelemente der Barrierefreiheitsfunktion 
 oder die Funktion selbst verstoßen gegen andere Anforderungen der EN.
 
 == Quellen
