@@ -47,7 +47,7 @@ Ggf. sind bei Touchbedienung außer dem gleichzeitigen Drücken von Gerätetaste
 === 4. Bewertung
 ==== Erfüllt
 
-* Bei Touchbedienung sind alle Funktionen der App über einfache Zeigeraktionen aktivierbar.
+Bei Touchbedienung sind alle Funktionen der App über einfache Zeigeraktionen aktivierbar.
 
 == Quellen
 
