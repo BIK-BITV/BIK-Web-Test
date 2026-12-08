@@ -28,10 +28,10 @@ Die Formulierung der Anforderung impliziert, dass Funktionen für Zwei-Wege-Spra
 
 === 4. Bewertung
 ==== Erfüllt
-Die Dokumentation der Funktion für Zwei-Wege-Sprachkommunikation verweist auf ITU-T G.722 oder eine andere geeignete Spezifikation, die Audiofrequenzen von mindestens 100 Hz bis mindestens 7 000 Hz unterstützt.
+* Die Dokumentation der Funktion für Zwei-Wege-Sprachkommunikation verweist auf ITU-T G.722 oder eine andere geeignete Spezifikation, die Audiofrequenzen von mindestens 100 Hz bis mindestens 7 000 Hz unterstützt.
 
 ==== Nicht erfüllt
-Es existiert keine  Dokumentation der Funktion für Zwei-Wege-Sprachkommunikation, oder die verfügbare Dokumentation enthält keinen Verweis auf ITU-T G.722 oder eine andere geeignete Spezifikation, die Audiofrequenzen von mindestens 100 Hz bis mindestens 7 000 Hz unterstützt.
+* Es existiert keine  Dokumentation der Funktion für Zwei-Wege-Sprachkommunikation, oder die verfügbare Dokumentation enthält keinen Verweis auf ITU-T G.722 oder eine andere geeignete Spezifikation, die Audiofrequenzen von mindestens 100 Hz bis mindestens 7 000 Hz unterstützt.
 
 == Quellen
 
