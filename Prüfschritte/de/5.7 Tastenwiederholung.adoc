@@ -33,15 +33,15 @@ Der Prüfschritt  käme nur zum Einsatz, wenn die Accessibility-Baseline des zu 
 === 4. Bewertung
 ==== Nicht anwendbar (Windows, MacOs, iOS, Android bei neueren Versionen)
 
-* Der Prüfschritt ist zurzeit für Webangebote in den Umgebungen Windows, MacOs, iOS, und neueren Versionen von Android nicht anwendbar (denn die Tastenwiederholung ist bei diesen Umgebungen in den Betriebssystemeinstellungen komplett abstellbar).
+Der Prüfschritt ist zurzeit für Webangebote in den Umgebungen Windows, MacOs, iOS, und neueren Versionen von Android nicht anwendbar (denn die Tastenwiederholung ist bei diesen Umgebungen in den Betriebssystemeinstellungen komplett abstellbar).
 
 ==== Erfüllt (bei Systemumgebungen ohne ganz abstellbare Tastenwiederholung)
 
-* Die aktivierte Anschlagverzögerung bei Texteingabefeldern greift.
+Die aktivierte Anschlagverzögerung bei Texteingabefeldern greift.
 
 ==== Nicht erfüllt (bei Systemumgebungen ohne ganz abstellbare Tastenwiederholung)
 
-* Die aktivierte Anschlagverzögerung bei Texteingabefeldern greift nicht.
+Die aktivierte Anschlagverzögerung bei Texteingabefeldern greift nicht.
 
 == Quellen
 
