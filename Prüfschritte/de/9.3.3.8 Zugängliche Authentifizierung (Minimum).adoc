@@ -71,7 +71,7 @@ CAPTCHAs werden vom Prüfschritt nur erfasst, wenn sie Teil eines Authentifizier
 
 ==== Nicht erfüllt
 
-Ein Authentifizierungsverfahren ist nur mit Hilfe eines kognitiven Funktionstests durchführbar (ausgenommen sind die Objekterkennung und das Wiedererkennen von selbst hinterlegten Inhalten). 
+* Ein Authentifizierungsverfahren ist nur mit Hilfe eines kognitiven Funktionstests durchführbar (ausgenommen sind die Objekterkennung und das Wiedererkennen von selbst hinterlegten Inhalten). 
 Es steht weder eine Alternative noch ein unterstützender Mechanismus (z. B. Kopieren und Einfügen auf dem gleichen Endgerät) zur Verfügung.
 
 == Einordnung des Prüfschritts
