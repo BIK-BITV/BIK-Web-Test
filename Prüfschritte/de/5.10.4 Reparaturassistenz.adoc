@@ -15,7 +15,7 @@ Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand (Webangebot oder App) e
 die als Autorenwerkzeug dienen (etwa eine Kommentar- oder Upload-Funktion). 
 Barrierefreiheits-Fehler in den erstellten Dokumenten bzw. Inhalten können zum Beispiel aufgezeigt werden, 
 wenn Templates bestimmte Funktionen bieten und diese nicht genutzt werden. Ein Hinweis könnte lauten, "Bitte vergeben Sie eine Überschrift", 
-oder "Wenn Sie ein informationstragendes Bild einfügen, vergeben Sie bitte einen passenden Alternativtext").
+oder "Falls das Bild nicht rein dekorativ ist, vergeben Sie bitte einen passenden Alternativtext").
 
 === 2. Prüfung
 
