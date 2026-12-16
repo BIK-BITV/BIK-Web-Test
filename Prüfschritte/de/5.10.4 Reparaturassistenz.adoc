@@ -35,7 +35,7 @@ oder "Falls das Bild nicht rein dekorativ ist, vergeben Sie bitte einen passende
 
 === 3. Hinweise
 * Nicht alle Mängel der Barrierefreiheit können automatisch ermittelt werden und damit zu Hinweisen zur Behebung der Fehler führen.
-* Die Anforderung schließt nicht den Möglichkeit aus, dass Eingabefehler automatisch korrigiert werden (Und in diesem Fall keine Hinweise auf Fehler nörtig wären).
+* Die Anforderung schließt nicht den Möglichkeit aus, dass Eingabefehler automatisch korrigiert werden (und in diesem Fall keine Hinweise auf Fehler nörtig wären).
 
 == Quellen
 * Zurzeit keine Quellen. 
