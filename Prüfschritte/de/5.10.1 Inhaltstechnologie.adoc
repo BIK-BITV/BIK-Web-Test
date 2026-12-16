@@ -18,7 +18,7 @@ Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand (Webangebot oder App) e
 
 === 2. Prüfung
 
-. Anforderungen  5.10.2 bis 5.10.5 prüfen.
+Anforderungen  5.10.2 bis 5.10.5 prüfen.
 
 === 3. Bewertung
 ==== Erfüllt:
