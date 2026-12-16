@@ -65,7 +65,7 @@ Nicht berücksichtigt werden Einstellungsmöglichkeiten der zugrunde liegenden P
 ==== 3.1 Hinweis zur Bestimmung der Zielgruppe der Barrierefreiheits-Funktion
 
 Viele Menschen mit Behinderung nutzen verschiedene Eingabemöglichkeiten, 
-z.B. fallweise die Maus oder die Tastatur. 
+z.B. fallweise die Maus- oder Toucheingabe oder die Tastatur. 
 Menschen haben nicht immer nur eine Art von Behinderung, 
 sondern häufig auch weitere Einschränkungen bzw. Behinderungen. 
 Bei der Bestimmung der Zielgruppe ist es deshalb wichtig, 
@@ -89,7 +89,7 @@ denn manche sehbehinderten Menschen nutzen zusätzlich auch eine Sprachausgabe.
 
 === 3.3 Hinweis auf andere anwendbare Anforderungen
 
-Bei Barrierefreiheitsfunktionen, für die dieser Prüfschritt nicht anwendbar ist, wenn die Funktion nicht dokumentiert ist,  kann es zu negativen Bewertungen in anderen Prüfschritten kommen.
+Bei Barrierefreiheitsfunktionen, für die dieser Prüfschritt nicht anwendbar ist, weil die Funktion nicht dokumentiert ist,  kann es zu negativen Bewertungen in anderen Prüfschritten kommen.
 
 === 4. Bewertung
 
