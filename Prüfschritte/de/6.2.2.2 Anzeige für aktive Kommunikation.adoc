@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn die Web-Anwendung eine Funktion zur Echtzeit Textkommunikation (RTT, Real-Time Text) anbietet und aktive Sprecher anzeigt, sollen die Aktivität vom Teilnehmern, die Echtzeit-Texteingaben machen, angezeigt werden.
+Wenn der Prüfgegenstand eine Funktion zur Echtzeit Textkommunikation (RTT, Real-Time Text) anbietet und aktive Sprecher anzeigt, sollen die Aktivität vom Teilnehmern, die Echtzeit-Texteingaben machen, angezeigt werden.
 
 == Warum wird das geprüft?
 
@@ -14,7 +14,7 @@ Die Anzeige der Aktivität in Videokonferenz-Sytemen erlaub Teilnehmern die Zuor
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn das Webangebot Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
+Der Prüfschritt ist anwendbar, wenn dr Prüfgegenstand Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
 
 === 2. Prüfung
 
@@ -42,9 +42,9 @@ Der Prüfschritt ist anwendbar, wenn das Webangebot Zwei-Wege-Kommunikation mit 
 
 === Abgrenzung zu anderen Prüfschritten
 
-Andere Anforderungen (etwa der ausreichende Grafikkontrast des Indikators von Aktivität) werden in den dafür zuständigen Prüfschritten wie 9.1.4.11 "Kontraste von Grafiken und grafischen Bedienelementen ausreichend" bewertet.
+Andere Anforderungen (etwa der ausreichende Grafikkontrast des Indikators von Aktivität) werden in den dafür zuständigen Prüfschritten wie 9.1.4.11 bzw. 11.1.4.11 "Kontraste von Grafiken und grafischen Bedienelementen ausreichend" bewertet.
 
-Der Prüfschritt 9.2.2.2 "Bewegte Inhalte abschaltbar" betrifft nur Inhalte, bei denen die Animation automatisch beginnt. Bei animierten Aktivitätsanzeigen wird die Bewegung dagegen über die jeweilige Sprecher- oder Texteingabe-Aktivität ausgelöst. Animierte Aktivitätsanzeigen sind deshalb kein Verstoß gegen die Anforderung in 2.2.2 "Bewegte Inhalte abschaltbar".
+Der Prüfschritt 9.2.2.2 bzw. 11.2.2.2 "Bewegte Inhalte abschaltbar" betrifft nur Inhalte, bei denen die Animation automatisch beginnt. Bei animierten Aktivitätsanzeigen wird die Bewegung dagegen über die jeweilige Sprecher- oder Texteingabe-Aktivität ausgelöst. Animierte Aktivitätsanzeigen sind deshalb kein Verstoß gegen die Anforderung in 2.2.2 "Bewegte Inhalte abschaltbar".
 
 === Einordnung des Prüfschritts nach EN 301 549 V4.1.1
 
