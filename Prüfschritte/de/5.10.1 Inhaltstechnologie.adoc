@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn es sich bei der Webanwendung um ein Autorenwerkzeug handelt, soll die Anwendung die Erstellung barrierefreier Inhalte unterstützen, vorhandene Barrierefreiheitsinformationen bei Umwandlungen erhalten, Unterstützung bei der Behebung erkannter Barrierefreiheitsprobleme anbieten und geeignete Vorlagen bereitstellen. Die Anforderungen gelten jeweils nur insoweit, wie das verwendete Ausgabeformat die dafür erforderlichen Barrierefreiheitsinformationen unterstützt.
+Wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, die als Autorenwerkzeug dienen (zum Beispiel Kommentarfunktionen oder die Möglichkeit, Inhalte hochzuladen), soll er die Erstellung barrierefreier Inhalte unterstützen. Konkret heißt das er soll die Anforderungen 5.10.2 bis 5.10.5 allesamt erfüllen.
 
 == Warum wird das geprüft?
 
@@ -14,23 +14,19 @@ Menschen mit Behinderungen benötigen barrierefreie Inhalte, um diese uneingesch
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn die Ansicht der App Teil eines Autorenwerkzeugs ist. 
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, die als Autorenwerkzeug dienen.
 
 === 2. Prüfung
 
-. Autorenwerkzeug identifizieren: Bietet das Produkt Funktionen zur Erstellung oder Bearbeitung von Inhalten?
-. Ausgabeformate ermitteln: Welche Formate kann das Werkzeug erzeugen (z. B. HTML, PDF, DOCX)?
-. Ausgabeformate bewerten:
-  * HTML: Wenn das Autorenwerkzeug HTML-Inhalte erzeugt, können die Anforderungen 5.10.2 bis 5.10.5 grundsätzlich für dieses Ausgabeformat geprüft werden. Die Prüfung erfolgt jedoch nicht automatisch durch den BITV-Test, sondern erfordert eine gesonderte Bewertung der jeweiligen Autorenwerkzeugfunktionen.
-  * Andere Ausgabeformate: Die Prüfung dieser Formate ist nicht Bestandteil des BITV-Tests. In einer Anmerkung darauf hinweisen, dass die Anforderungen 5.10.2 bis 5.10.5 auch für diese Ausgabeformate gelten, soweit sie die jeweils erforderlichen Barrierefreiheitsinformationen unterstützen.
+. Anforderungen  5.10.2 bis 5.10.5 prüfen.
 
-=== 3. Hinweise
-
-Da die Prüfung eines Nicht-HTML-Ausgabeformats nicht mit diesem Prüfverfahren erfolgen kann, muss der Prüfschritt mit „nicht anwendbar“ bewertet werden. Es sollte jedoch in einer Anmerkung darauf hingewiesen werden, dass die Anforderungen an die Barrierefreiheit auch für andere Ausgabeformate gelten, soweit diese die entsprechenden Barrierefreiheitsinformationen unterstützen.
+=== 3. Bewertung
+==== Erfüllt:
+Die Prüfschritte 5.10.2 bis 5.10.5 sind allesamt erfüllt.
 
 == Einordnung des Prüfschritts
 
-=== Einordnung des Prüfschritts nach EN 301 549 V.3.2.1
+=== Einordnung des Prüfschritts nach EN 301 549 V.4.1.1
 
 [.BLOCK_LANG_EN]
 === 5.10.1 Content technology
