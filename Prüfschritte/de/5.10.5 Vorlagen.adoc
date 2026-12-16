@@ -23,9 +23,6 @@ damit Menschen mit Behinderungen die erstellten Inhalte dann gut nutzen können.
 Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, die als Autorenwerkzeug dienen und Vorlagen (z. B. Eingabemasken) für die Erstellung von Inhalten anbietet.
 Es können lediglich Autorenwerkzeuge geprüft werden, die erstellte Inhalte im Prüfgegenstand selbst anzeigen und deren Output deshalb unmittelbar oder nach Freigabe im selben Verfahren überprüft werden kann.
 
-Für Autorenwerkzeuge, die INhalte in Formaten erzeugen die nicht im selben Prüfverfahren überprüfbar sind
-
-
 === 2. Prüfung
 
 . Autorenwerkzeug öffnen
@@ -41,10 +38,10 @@ ansonsten die Standardvorlage nutzen.
 . Testausgaben auf Barrierefreiheit prüfen 
 (Mängel sind zusätzlich bei den sonstigen anwendbaren Prüfschritten einzutragen).
 
-=== 3. Hinweise
-
-Für die Prüfpraxis sind weitere Hinweise notwendig, auf GitHub können Sie
-https://github.com/BIK-BITV/BIK-Web-Test/issues[dazu ein Issue eröffnen].
+=== 3. Bewertung
+==== Erfüllt:
+* Mindestens ein Template unterstützt die Erstellung von barrierefreien Inhalten -- das heißt konkret, die erzeugten Inhalte erfüllen alle Anforderungen von Teil 9 (Web) Teil 10 (Dokumente) bzw, Teil 11 (Software) der EN 301 549).
+* Falls es mehrere alternative Templates für die Erstellung von Inhalten gibt, ist dasjenige, welches barrierefreie Inhalte erzeugt, entsprechend gekennzeichnet ist.
 
 == Quellen
 * Zurzeit keine Quellen. 
@@ -52,17 +49,6 @@ https://github.com/BIK-BITV/BIK-Web-Test/issues[dazu ein Issue eröffnen].
 == Einordnung des Prüfschritts
 === Einordnung des Prüfschritts nach EN 301 549 V3.2.1
 
-[.BLOCK_LANG_EN]
-==== 11.8.5 Templates
-____
-[.BLOCK_LANG_EN]
-When an authoring tool provides templates, at least one template that supports
-the creation of content that conforms to the requirements of clauses 9 (Web)
-or 10 (Non-web documents) as applicable shall be available and identified as
-such.
-____
-
-=== Einordnung des Prüfschritts nach EN 301 549 V4.1.1
 
 [.BLOCK_LANG_EN]
 ==== 5.10.5 Templates
