@@ -4,8 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Ist die Seite Teil eines Autorenwerkzeugs und bietet Funktionen zur Erkennung von
-Barrierefreiheits-Fehlern bei der Erstellung von Dokumenten, dann sollen
+Wenn ein Autorenwerkzeug Barrierefreiheitsmängel bei der Erstellung von Inhalten erkennen kann, dann sollen
 Vorschläge zur Behebung dieser Fehler verfügbar sein.
 
 == Wie wird geprüft?
