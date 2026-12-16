@@ -30,7 +30,7 @@ muss für die Barrierefreiheit optimierbar sein,
 ansonsten ist dieser Prüfschritt nicht anwendbar. 
 Dies ist für Web Content Management Systeme und Kommentar- bzw. Uploadfunktionen grundsätzlich gegeben. 
 
-Es können lediglich Autorenwerkzeuge geprüft werden, 
+Es können in diesem Verfahren lediglich Autorenwerkzeuge geprüft werden, 
 die erstellte Inhalte im Prüfgegenstand selbst anzeigen 
 und deren Output deshalb unmittelbar oder nach Freigabe im selben Verfahren überprüft werden kann.
 
