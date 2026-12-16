@@ -43,7 +43,7 @@ Einige Beispiele:
 sollen in der Ausgabe als programmatisch ermittelbare Überschriften umgesetzt sein
 *  Falls das Autorenwerkzeug die Einfügung von Bildern erlaubt, 
 prüfen, ob für diese Alternativtexte definiert werden können 
-und diese in der Ausgabe programmatisch verfügbar sind.
+und diese in der Ausgabe dann programmatisch verfügbar sind.
 
 === 3. Hinweise
 
