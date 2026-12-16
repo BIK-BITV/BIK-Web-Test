@@ -4,19 +4,17 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn die Seite Teil eines Autorenwerkzeugs ist und Vorlagen 
-bzw. Eingabemasken für die Dokumente, die es erstellt, anbietet, 
-soll mindestens eine der angebotenen Vorlagen 
-die Erstellung barrierefreier Web- 
+Wenn ein Autorenwerkzeug Vorlagen bzw. Eingabemasken für die Erstellung von Inhalten anbietet, 
+soll mindestens eine der angebotenen Vorlagen die Erstellung barrierefreier Web- 
 oder Nicht-Web-Dokumente ermöglichen (je nach Dokumententyp).
 
-Falls es alternative Vorlagen gibt, 
-sollten für die Barrierefreiheit optimierte Vorlagen 
+Falls es verschiedene Vorlagen gibt, sollten für die Barrierefreiheit optimierte Vorlagen 
 eindeutig als solche zu identifizieren sein.
 
 == Warum wird das geprüft?
 
-(folgt)
+Menschen, die Autorenwerkzeuge nutzen, sollen die Möglichkeit haben, barrierefreie Inhalte zu erstellen, 
+damit Menschen mit Behinderungen die erstellten Inhalte dann gut nutzen können.
 
 == Wie wird geprüft?
 
