@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn die Webseite dokumentierte Funktionen für die Barrierefreiheit bereithält, die
+Wenn der Prüfgegenstand (Webangebot oder App) dokumentierte Funktionen für die Barrierefreiheit bereithält, die
 spezielle Bedürfnisse von Nutzenden erfüllen, soll die Aktivierung dieser
 Funktionen für diese Nutzendengruppe barrierefrei möglich sein.
 Das bedeutet, dass die Barrierefreiheitsfunktion für die Nutzendengruppe, die
@@ -26,11 +26,10 @@ Beispiele für Barrierefreiheitsfunktionen:
 
 == Warum wird das geprüft?
 
-Barrierefreiheitsfunktionen, die von der zu testenden Webseite 
-(also nicht vom Betriebssystem oder dem Browser) bereitgestellt werden, 
+Barrierefreiheitsfunktionen, die im Prüfgegenstand selbst angeboten werden, 
 sollen von Nutzenden, die diese brauchen, selbstständig aktivierbar sein.
 
-Wenn die Webseite beispielsweise eine Funktion zur Verfügung stellt, 
+Wenn ein Webangebot oder eine App beispielsweise eine Funktion zur Verfügung stellt, 
 mit der die Kontrastverhältnisse verbessert werden, 
 müssen sämtliche Bedienelemente, die zur Aktivierung der Funktion bedient werden müssen, 
 auch in der Standardansicht ein ausreichendes Kontrastverhältnis aufweisen. 
@@ -43,23 +42,21 @@ die Funktion zur Kontrasterhöhung selbstständig aktivieren können.
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn die zu prüfende Webseite 
-spezielle Barrierefreiheits-Funktionen bereithält, die dokumentiert sind. 
+Der Prüfschritt ist anwendbar, wenn dder Prüfgegenstand spezielle Barrierefreiheits-Funktionen anbietet, die dokumentiert sind. 
 Diese Dokumentation einer Funktion kann auf verschiedene Weise erfolgen:
 
 * über ein beschriftetes Bedienelement, z.B. über einen Schalter mit Beschriftung "Leichte Sprache" 
 * über ein konventionelles Symbol, z.B. Gebärdensprach-Icon (zwei Hände) für einen Link zur Seite mit Gebärdensprache,  Leichte-Sprache-Icon (Leser mit Buch) für einen Link zu einer Version mit leichter Sprache, ein Lautsprecher Icon zum Vorlesen der Seite, oder einen vertikal geteilten Kreis mit schwarzer und weißer Hälfte für eine Hochkontrasteinstellung
 * über explizite, meist über ein Einstellungs-Menü erreichbare Einstellungen des Angebots (z.B. "Bewegung abschalten" oder "erhöhter Kontrast") 
-* über die Dokumentation in Seiten, die technischen Hinweise zu Features, Nutzungsweisen oder die Zugänglichkeit mit Hilfsmitteln bereitstellen
-* Über die Erfassung der Funktion in der Erklärung zur Barrierefreiheit
+* über die Dokumentation in Seiten bzw. Ansichten, die technischen Hinweise zu Features, Nutzungsweisen oder die Zugänglichkeit mit Hilfsmitteln bereitstellen
+* Über die Erfassung der jeweiligen Funktionen in der Erklärung zur Barrierefreiheit
 
-Nicht berücksichtigt werden Einstellungsmöglichkeiten im User Agent oder im System (also Einstellungen im Browser oder in den Bedienungshilfen des Betriebssystems).
+Nicht berücksichtigt werden Einstellungsmöglichkeiten der zugrunde liegenden Plattform. Bei Webangeboten sind das Einstellugen im Browser, bei Apps Einstellungen in den Bedienungshilfen des Betriebssystems.
 
 === 2. Prüfung
 
-. Webseite aufrufen.
+. Prüfgegenstand aufrufen.
 . Falls dokumentierte Barrierefreiheitsfunktionen angeboten werden:
-+
   * Ist die Barrierefreiheits-Funktion für die Zielgruppen identifizierbar?
   * Ist die Barrierefreiheits-Funktion für die Zielgruppen selbstständig aktivierbar?
 
