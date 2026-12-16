@@ -4,11 +4,9 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Ermöglicht das Webangebot Zwei-Wege-Kommunikation (eine Sprechverbindung in beide Richtungen, 
-z.B. Sprach- und Videotelefonie), 
-muss es ebenfalls Zwei-Wege-Textkommunikation in Echtzeit (RTT, Real-Time Text) zur Verfügung stellen. 
-Echtzeit bedeutet hier, 
-dass schon die Eingabe einzelner Zeichen übertragen und dem Empfänger angezeigt wird. 
+Ermöglicht der Prüfgegenstand (Webangebot oder App) Zwei-Wege-Kommunikation (eine Sprechverbindung in beide Richtungen, 
+z.B. Sprach- und Videotelefonie), muss er ebenfalls Zwei-Wege-Textkommunikation in Echtzeit (RTT, Real-Time Text) zur Verfügung stellen. 
+Echtzeit bedeutet hier, dass schon die Eingabe einzelner Zeichen übertragen und dem Empfänger angezeigt wird. 
 Die Nutzenden müssen den eingegebenen Text nicht erst aktiv abschicken.
 
 == Warum wird das geprüft?
@@ -22,12 +20,12 @@ gleichrangig an Kommunikation teilzuhaben.
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, 
-wenn das zu testende Webangebot Zwei-Wege-Kommunikation ermöglicht. 
+wenn der Prüfgegenstand Zwei-Wege-Kommunikation ermöglicht. 
 Dies umfasst z. B. webbasierte Sprach- und Videotelefonie.
 
 === 2. Prüfung
 
-. Webangebot öffnen.
+. Prüfgegenstand aufrufen.
 . Wenn eine Funktion für die Zwei-Wege-Kommunikation geboten wird, 
 prüfen, ob auch Zwei-Wege-Textkommunikation in Echtzeit (RTT, Real-time Text) unterstützt wird.
 
