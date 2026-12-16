@@ -5,14 +5,13 @@ include::include/attributes.adoc[]
 == Was wird geprüft?
 
 Wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, die als Autorenwerkzeug dienen (zum Beispiel Kommentarfunktionen oder die Möglichkeit, Inhalte hochzuladen), 
-soll er die Erstellung von barrierefreien Dokumenten erlauben und den Nutzer dabei unterstützen.
+soll er die Erstellung von barrierefreien Inhalten erlauben und Nutzende dabei unterstützen.
 
 == Warum wird das geprüft?
-Für Hilfsmittelnutzer, die eine programmatische Ermittelbarkeit von Informationen brauchen, 
+Für Hilfsmittelnutzende, die eine programmatische Ermittelbarkeit von Informationen brauchen, 
 ist es wichtig, dass Autorenwerkzeuge dies bei der Erzeugung von Inhalten unterstützen. 
 Wenn zum Beispiel eine Kommentarfunktion die Vergabe einer Überschrift erlaubt, 
-sollte diese auf der erzeugten (bzw. aktualisierten) Seite 
-auch als Überschrift ausgezeichnet sein, 
+sollte diese im erzeugten (bzw. aktualisierten) Inhalt auch als Überschrift ausgezeichnet sein, 
 damit Hilfsmittel-Nutzende diese semantische Information auswerten können 
 (zum Beispiel zum Navigieren von Kommentar zu Kommentar).
 
@@ -21,29 +20,24 @@ damit Hilfsmittel-Nutzende diese semantische Information auswerten können
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist bei der Prüfung von Autorenwerkzeugen 
-wie Content Management Systemen anwendbar. 
-Ebenfalls anwendbar ist der Prüfschritt auf Kommentar- oder Upload-Funktionen 
-die die semantische Strukturierung erlauben, 
-zum Beispiel die Vergabe einer Kommentar-Überschrift
-oder die Eingabe eines Alternativtextes für hochzuladende Bilder.
+wie webbasierten Content Management Systemen anwendbar. 
+Ebenfalls anwendbar ist der Prüfschritt auf Kommentar- oder Upload-Funktionen.
 
 Die Prüfung bezieht sich in erster Linie auf die Ausgabe des jeweiligen Autorenwerkzeugs.
 
 Der Dokumenttyp, den das Autorenwerkzeug erstellt, 
 muss für die Barrierefreiheit optimierbar sein, 
 ansonsten ist dieser Prüfschritt nicht anwendbar. 
-Dies ist für Web Content Management Systeme und Kommentarfunktionen grundsätzlich gegeben. 
+Dies ist für Web Content Management Systeme und Kommentar- bzw. Uploadfunktionen grundsätzlich gegeben. 
 
 Es können lediglich Autorenwerkzeuge geprüft werden, 
 die erstellte Inhalte im Prüfgegenstand selbst anzeigen 
-und deren Output deshalb unmittelbar oder nach Freigabe überprüft werden kann.
+und deren Output deshalb unmittelbar oder nach Freigabe im selben Verfahren überprüft werden kann.
 
 === 2. Prüfung
 
-. Mittels Autorenwerkzeug (z. B. Kommentarfunktion) Eingaben machen
-und Ausgaben generieren (und ggf. freigegeben).
-. Die so erzeugten Ihnalte auf Barrierefreiheit überprüfen.
-Alle anwendbaren Prüfschritte sind potenziell betroffen. 
+. Mittels Autorenwerkzeug (z. B. Kommentarfunktion) Eingaben machen und Ausgaben generieren (und ggf. freigegeben).
+. Die so erzeugten Ihnalte auf Barrierefreiheit überprüfen. Alle anwendbaren Prüfschritte sind potenziell betroffen. 
 Einige Beispiele:
 
 *  Im Autorenwerkzeug festgelegte Überschriften 
