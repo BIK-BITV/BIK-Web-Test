@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, die als Autorenwerkzeug dienen (zum Beispiel Kommentarfunktionen oder die Möglichkeit, Inhalte hochzuladen), soll er die Erstellung barrierefreier Inhalte unterstützen. Konkret heißt das er soll die Anforderungen 5.10.2 bis 5.10.5 allesamt erfüllen.
+Wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, die als Autorenwerkzeug dienen (zum Beispiel Kommentarfunktionen oder die Möglichkeit, Inhalte hochzuladen), soll er die Erstellung barrierefreier Inhalte unterstützen. Konkret heißt das, der Prüfgegenstand soll die Anforderungen 5.10.2 bis 5.10.5 allesamt erfüllen.
 
 == Warum wird das geprüft?
 
