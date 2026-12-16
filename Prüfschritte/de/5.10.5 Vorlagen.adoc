@@ -20,10 +20,7 @@ damit Menschen mit Behinderungen die erstellten Inhalte dann gut nutzen können.
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, 
-wenn die Seite Teil eines Autorenwerkzeugs ist 
-und Vorlagen (z. B. Eingabemasken) für die Dokumente, 
-die es erstellt, anbietet.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, die als Autorenwerkzeug dienen und Vorlagen (z. B. Eingabemasken) für die Erstellung von Inhalten anbietet.
 Im BITV-Test können lediglich webbasierte Autorenwerkzeuge getestet werden, 
 die eine Ausgabe im Web-Format erzeugen 
 (z. B. ein Content Management System, 
