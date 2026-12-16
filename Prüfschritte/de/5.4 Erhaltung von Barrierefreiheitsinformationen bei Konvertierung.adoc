@@ -4,13 +4,13 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn die Webseite Dokumente in andere Formate konvertiert, 
+Wenn der Prüfgegenstand (Webangebot oder App) Dokumente in andere Formate konvertiert, 
 sollen vorhandene Barrierefreiheits-Informationen im Zielformat übernommen werden, 
 wenn das Zielformat diese Informationen grundsätzlich unterstützt.
 
 == Warum wird das geprüft?
 
-Wenn die Webseite Konvertierungsfunktionen anbietet, 
+Wenn das Webangebot odr die App Konvertierungsfunktionen anbietet, 
 sollen Barrierefreiheitsinformationen im Ausgangsformat 
 im Zielformat erhalten bleiben, sofern das Zielformat diese Informationen  unterstützt.
 So unterstützen HTML- und PDF-Dateien die Auszeichnung von Überschriften, 
@@ -29,7 +29,7 @@ Beispiel: Ein PDF-Dokument hat neun Überschriftenebenen, bei der Konvertierung 
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist grundsätzlich anwendbar, 
-wenn die Webseite digitale Formate wie Text, Audio und Video konvertiert. 
+wenn der Prüfgegenstand (Webangebot oder App) digitale Formate wie Text, Audio und Video konvertiert. 
 Sind jedoch entweder das Ausgangs- oder das Zielformat der Konvertierung nicht HTML, 
 kann der Prüfschritt nicht in diesem Verfahren geprüft werden, 
 denn hier müsste zusätzlich eine Prüfung des abweichenden Formats durchgeführt werden. 
