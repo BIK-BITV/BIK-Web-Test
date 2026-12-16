@@ -21,7 +21,7 @@ damit Menschen mit Behinderungen die erstellten Inhalte dann gut nutzen können.
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, die als Autorenwerkzeug dienen und Vorlagen (z. B. Eingabemasken) für die Erstellung von Inhalten anbietet.
-Es können lediglich Autorenwerkzeuge geprüft werden, die erstellte Inhalte im Prüfgegenstand selbst anzeigen und deren Output deshalb unmittelbar oder nach Freigabe im selben Verfahren überprüft werden kann.
+Es können hier lediglich Autorenwerkzeuge geprüft werden, die erstellte Inhalte im Prüfgegenstand selbst anzeigen und deren Output deshalb unmittelbar oder nach Freigabe im selben Verfahren überprüft werden kann.
 
 === 2. Prüfung
 
