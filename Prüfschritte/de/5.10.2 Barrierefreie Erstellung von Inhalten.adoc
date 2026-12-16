@@ -22,7 +22,6 @@ damit Hilfsmittel-Nutzende diese semantische Information auswerten können
 Der Prüfschritt ist bei der Prüfung von Autorenwerkzeugen 
 wie webbasierten Content Management Systemen anwendbar. 
 Ebenfalls anwendbar ist der Prüfschritt auf Kommentar- oder Upload-Funktionen.
-
 Die Prüfung bezieht sich in erster Linie auf die Ausgabe des jeweiligen Autorenwerkzeugs.
 
 Der Dokumenttyp, den das Autorenwerkzeug erstellt, 
