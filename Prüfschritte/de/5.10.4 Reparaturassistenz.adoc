@@ -4,24 +4,23 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn ein Autorenwerkzeug Barrierefreiheitsmängel bei der Erstellung von Inhalten erkennen kann, dann sollen
+Wenn ein Autorenwerkzeug Barrierefreiheits-Fehler bei der Erstellung von Inhalten erkennen kann, dann sollen
 Vorschläge zur Behebung dieser Fehler verfügbar sein.
 
 == Wie wird geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, 
-wenn die Seite Teil eines Autorenwerkzeugs ist 
-oder eine Autorfunktion enthält (etwa eine Kommentarfunktion). 
-Barrierefreiheits-Fehler in den erstellten Dokumenten bzw. Inhalten 
-können aufgezeigt werden (z. B. "Bitte vergeben Sie eine Überschrift" 
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, 
+die als Autorenwerkzeug dienen (etwa eine Kommentarfunktion). 
+Barrierefreiheits-Fehler in den erstellten Dokumenten bzw. Inhalten können zum Beispiel aufgezeigt werden, 
+wenn Templates bestimmte Funktionen bieten und diese nicht genutzt werden (z. B. "Bitte vergeben Sie eine Überschrift" 
 oder "Wenn Sie ein informationstragendes Bild einfügen, 
 vergeben Sie bitte einen passenden Alternativtext").
 
 === 2. Prüfung
 
-. Auf der Seite Inhalte erstellen und dabei vorhandene
+. Im Autorenwerkzeug Inhalte erstellen und dabei vorhandene
   Auszeichnungsmöglichkeiten *nicht* nutzen, z. B.:
    * Vorhandene Felder für Überschriften leer lassen,
      Überschriftenauszeichung von Text-Editoren nicht nutzen
@@ -36,13 +35,8 @@ vergeben Sie bitte einen passenden Alternativtext").
   prüfen, ob Hinweise für die Korrektur der Fehler gegeben werden.
 
 === 3. Hinweise
-Der Begriff "Dokumente" wird in dieser Anforderung weit gefasst und umfasst Web-
-und Nicht-Web-Dokumente.
-Siehe dazu auch Kapitel 9 (Web-Inhalte) und Kapitel 10 (Nicht-Web-Inhalte) der
-EN 301 549.
-
-Für die Prüfpraxis sind weitere Hinweise notwendig, auf GitHub können Sie
-https://github.com/BIK-BITV/BIK-Web-Test/issues[dazu ein Issue eröffnen].
+* Nicht alle Mängel der Barrierefreiheit können automatisch ermittelt werden und damit zu Hinweisen zur Behebung der Fehler führen.
+* Die Anforderung schließt nicht den Möglichkeit aus, dass Eingabefehler automatisch korrigiert werden (Und in diesem Fall keine Hinweise auf Fehler nörtig wären).
 
 == Quellen
 * Zurzeit keine Quellen. 
