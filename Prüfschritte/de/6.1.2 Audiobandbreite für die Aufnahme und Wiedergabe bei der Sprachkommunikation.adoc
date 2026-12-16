@@ -5,9 +5,9 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Um gute Sprachverständlichkeit bei der Zwei-Wege-Sprachkommunikation zu garantieren, soll die App beim Kodieren und Dekodieren von Audio einen Frequenzbereich nutzen, dessen obere Grenze mindestens bis 7.000 Hz reicht.
+Um gute Sprachverständlichkeit bei der Zwei-Wege-Sprachkommunikation zu garantieren, soll der Prüfgegenstand (Webangebot oder App) beim Kodieren und Dekodieren von Audio einen Frequenzbereich nutzen, dessen obere Grenze mindestens bis 7.000 Hz reicht.
 
-Damit die Software diesen Prüfschritt besteht, muss sie mindestens HD-Telefonie / Telefonie in ISDN-Qualität bieten. Dazu kann z.B. der weit verbreitete Codec G.722 genutzt werden.
+Damit der Prüfgegenstand diesen Prüfschritt besteht, muss er mindestens HD-Telefonie / Telefonie in ISDN-Qualität bieten. Dazu kann z.B. der weit verbreitete Codec G.722 genutzt werden.
 
 == Warum wird das geprüft?
 
@@ -16,12 +16,12 @@ Gute Sprachqualität ist besonders für Menschen mit Hörbehinderungen wichtig. 
 == Wie wird das geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
-Der Prüfschritt ist anwendbar, wenn die App eine Zwei-Wege-Sprachkommunikation anbietet.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand eine Zwei-Wege-Sprachkommunikation anbietet.
 
 === 2. Prüfung
-Falls die Webversion der zu prüfenden Videokonferenz-Anwendung das Teilen des Bildschirms einschließlich Ton unterstützt:
+Falls die zu prüfende Videokonferenz-Anwendung das Teilen des Bildschirms einschließlich Ton unterstützt:
 
-. In dem zu prüfenden Webangebot eine Videokonferenz anlegen.
+. In Prüfgegenstand eine Videokonferenz anlegen.
 . Die Site https://onlinetonegen.com/[Online Tone Generator] aufrufen.
 . Eine andere Teilnehmerin mit gutem Hörvermögen einladen. (Falls beide Teilnehmenden im selben Raum sind, empfiehlt es sich zur Vermeidung von Rückkopplungen, dass die andere Teilnehmerin ihr Audio auf stumm stellt.)
 . Für die Teilnehmerin den eigenen Bildschirm (einschließlich Ton) teilen.
