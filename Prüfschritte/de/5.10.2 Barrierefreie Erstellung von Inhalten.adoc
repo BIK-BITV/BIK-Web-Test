@@ -35,7 +35,7 @@ und deren Output deshalb unmittelbar oder nach Freigabe im selben Verfahren übe
 
 === 2. Prüfung
 
-. Mittels Autorenwerkzeug (z. B. Kommentarfunktion) Eingaben machen und Ausgaben generieren (und ggf. freigegeben).
+. Mittels Autorenwerkzeug (z. B. Kommentar- oder Upload-Funktion) Eingaben machen und Ausgaben generieren (und ggf. freigegeben).
 . Die so erzeugten Ihnalte auf Barrierefreiheit überprüfen. Alle anwendbaren Prüfschritte sind potenziell betroffen. 
 Einige Beispiele:
 
