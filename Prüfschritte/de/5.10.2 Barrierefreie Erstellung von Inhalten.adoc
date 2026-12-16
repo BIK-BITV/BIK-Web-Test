@@ -47,22 +47,15 @@ und diese in der Ausgabe dann programmatisch verfügbar sind.
 
 === 3. Hinweise
 
-* Der Prüfschritt verlangt nicht 
-die Bereitstellung bestimmter semantischer Umsetzungen. 
-Wenn zum Beispiel bei einer Kommentarfunktion 
-von Nutzern keine Überschrift vergeben werden kann
-ist das nicht negativ zu bewerten. 
-Hier entsteht kein Nachteil gegenüber sehenden Nutzern, 
+* Der Prüfschritt verlangt nicht die Bereitstellung bestimmter semantischer Umsetzungen. 
+Wenn zum Beispiel bei einer Kommentarfunktion von Nutzern keine Überschrift vergeben werden kann,
+ist das nicht negativ zu bewerten. Hier entsteht kein Nachteil gegenüber sehenden Nutzern, 
 auch diese haben keine Überschrift. 
-Anders bei Bildern: Wenn ein Bild eingefügt werden kann, 
-entsteht ein Nachteil für nicht-visuelle Nutzer, 
-wenn nicht im selben Zug ein Alternativtext definiert werden kann, 
-der den Bildinhalt benennt oder beschreibt.
+Anders bei Bildern: Wenn ein Bild eingefügt werden kann, entsteht ein Nachteil für nicht-visuelle Nutzer, 
+wenn nicht im selben Zug ein Alternativtext definiert werden kann, der den Bildinhalt benennt oder beschreibt.
 
-* Das Autorenwerkzeug darf für die Erstellung von barrierefreien Dokumenten 
-von anderen Werkzeugen abhängen, 
-um spezifische Kriterien zu erfüllen. 
-Das könnte z. B. ein zusätzliches Werkzeug für die Erstellung von Untertiteln sein.
+* Das Autorenwerkzeug darf für die Erstellung von barrierefreien Dokumenten von anderen Werkzeugen abhängen, 
+um spezifische Kriterien zu erfüllen. Das könnte z. B. ein zusätzliches Werkzeug für die Erstellung von Untertiteln sein.
 
 == Quellen
 * Zurzeit keine Quellen.
