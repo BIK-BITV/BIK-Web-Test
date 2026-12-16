@@ -4,11 +4,10 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist oder Teile enthält, die als Autorenwerkzeug dienen
-und Umstrukturierungen oder Funktionen zur Neucodierung bietet,
-dann werden die Informationen zur Zugänglichkeit in der erzeugten Ausgabe übernommen, 
-sofern gleichwertige Mechanismen zur Speicherung der Zugänglichkeitsinformationen 
-im Zieldokumententyp der Ausgabe existieren.
+Wenn der Prüfgegenstand (Webangebot oder App) ein Autorenwerkzeug ist
+und Umstrukturierungen oder Funktionen zur Neucodierung von Inhalten bietet,
+dann werden für die Zugänglichkeit wichtige semantische Informationen des zu transformierenden Inhalts in das Zielformat übernommen, 
+sofern dort gleichwertige Mechanismen zur Abbildung dieser semantischen Informationen existieren.
 
 == Warum wird das geprüft?
 
@@ -37,31 +36,31 @@ Der Dokumententyp bzw. die Technologie bleibt gleich.
 
 Rekodierungstransformationen sind Transformationen, 
 bei denen die Technologie bzw. der Dokumententyp geändert wird. 
-Dies könnte z. B. die Umwandlung eines HTML Dokuments in ein PDF sein.
+Dies könnte z. B. die Umwandlung eines HTML-Dokuments in ein PDF sein.
 
 === 2. Prüfung
 
-. Beispieldokument im Eingangsformat wählen. 
+. Inhalt bzw. Beispieldokument im Eingangsformat auswählen. 
 Wenn z. B. ein Autorenwerkzeug eine Rekodierungstransformation von HTML nach PDF bietet, 
 wäre das Eingangsformat eine HTML-Datei.
-. Datei im Eingagsformat öffnen und in das Zielformat bzw. in eine andere Struktur umwandeln.
-. Datei im Zielformat oder in der Zielstruktur überprüfen. 
+. Inhalt bzw. Beispieldokument in das Zielformat bzw. in eine andere Struktur umwandeln.
+. Inhalt im Zielformat oder in der Zielstruktur überprüfen. 
 Je nach Dokumententyp erfordert dies Überprüfungen, 
 die nicht im Rahmen des aktuell genutzten Prüfverfahrens selbst vorgenommen werden können. 
-Ein Beispiel wäre die Transformation eines HTML-Dokuments zum PDF-Dokument oder das Versenden einer App-Ansicht als Text-Email.
+Ein Beispiel wäre die Transformation eines HTML-Dokuments in ein PDF-Dokument, oder das Versenden einer App-Ansicht als Text-Email.
 
 Soweit das Zielformat die Semantik unterstützt, ist dann etwa zu prüfen:
 
-* Sind alle Überschriften aus der Quelle übernommen worden?
-* Sind Alternativtexte von Grafiken in der Transformation enthalten?
-* Sind in Datentabellen nach Transformation Spaltenüberschriften weiter programmatisch ermittelbar?
+* Sind programatisch ermittelbare Überschriften des Eingangsformats ins Zielformat übernommen worden?
+* Sind Alternativtexte von Grafiken nach der Transformation noch enthalten?
+* Sind bei Datentabellen programmatisch ermittelbare Spaltenüberschriften nach Transformation noch programmatisch ermittelbar?
 
 === 3. Hinweise
 
 * Die Schritte müssen für jedes Eingangs- und Zielformat,  das der Prüfgegenstand für die Transformation unterstützt, wiederholt werden.
-* Es brauchen nur solche semantischen Informationen erhalten werden, die das durch die Transformation erzeugte Ausgangsformat generell unterstützt.
+* Es brauchen nur solche semantischen Informationen erhalten werden, die das durch die Transformation erzeugte Zielformat generell unterstützt.
 * Auch wenn die Web-Anwendung lediglich die Struktur des Eingangsdokuments verändert, muss sichergestellt werden, 
-dass das erzeugte Ausgangsformat noch alle für die Barrierefreiheit relevanten Informationen enthält.
+dass das erzeugte Zielformat noch alle für die Barrierefreiheit relevanten Informationen enthält.
 
 
 == Quellen
