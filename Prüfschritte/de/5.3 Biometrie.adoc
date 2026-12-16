@@ -4,43 +4,37 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn die Webseite biometrische Merkmale 
+Wenn der Prüfgegenstand (Webangebot oder App) biometrische Merkmale 
 (z.B. Fingerabdruck, Gesichtserkennung, Spracherkennung) 
 für die Authentifizierung oder für die Steuerung nutzt, 
 muss es auch nicht-biometrische Wege der Authentifizierung oder Steuerung geben.
 
 Als Alternative muss mindestens eine nicht-biometrische Methode angeboten werden, 
-etwa die Eingabe von Nutzenden-Name und Passwort. 
-(Für diese gelten dann natürlich alle anderen Anforderungen, 
+etwa die Eingabe von Nutzenden-Name und Passwort. (Für diese gelten dann natürlich alle anderen Anforderungen, 
 etwa die der Tastaturbedienbarkeit und der Verfügbarkeit von programmatisch ermittelbaren Namen.) 
 
 == Warum wird das geprüft?
 
-Die biometrische Identifizierung (bzw. Authentifizierung) 
-kann gerade für Menschen mit Behinderung sinnvoll sein 
-und den Zugang zu geschützten Systemen erleichtern. 
-Die Berührung eines Sensors mit dem Finger 
+Die biometrische Identifizierung (bzw. Authentifizierung) kann gerade für Menschen mit Behinderung sinnvoll sein 
+und den Zugang zu geschützten Systemen erleichtern. Die Berührung eines Sensors mit dem Finger 
 ist schneller und einfacher als die Eingabe einer Pin oder eines Passworts. 
-Es muss aber für Menschen, 
-welche z.B. aufgrund von Behinderungen die angebotene Methode 
-der biometrischen Identifizierung nicht nutzen können, 
-eine nutzbare Alternative geben. 
+Es muss aber für Menschen, welche z.B. aufgrund von Behinderungen die angebotene Methode 
+der biometrischen Identifizierung nicht nutzen können, eine nutzbare Alternative geben. 
 
 == Wie wird geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, 
-wenn die Webseite biometrische Merkmale für die Nutzeridentifizierung oder Steuerung nutzt.
+wenn der Prüfgegenstand biometrische Merkmale für die Nutzeridentifizierung oder Steuerung nutzt.
 
 === 2. Prüfung
 
-. Webseite öffnen
-. Prüfen, ob nicht-biometrische Alternativen 
-zur angebotenen biometrischen Identifizierung angeboten werden.
-. Bedienkonzept der wesentlichen Funktionen auf den zu testenden Webseiten
-  untersuchen:
-+
+. Prüfgegenstand aufrufen
+. Falls eine biometrische Identifizierung angeboten wird: Prüfen, ob auch eine nicht-biometrische Alternative 
+angeboten wird.
+. Bedienkonzept der wesentlichen Funktionen des Prüfgegenstands untersuchen:
+
   * Wird Biometrie für die Steuerung genutzt?
   * Gibt es neben der identifizierten biometrischen Steuerung 
   alternative nicht-biometrische Steuerungsmethoden?
@@ -49,7 +43,7 @@ zur angebotenen biometrischen Identifizierung angeboten werden.
 ==== 3.1 Biometrische Authentifizierung 
 
 Zurzeit wird Biometrie hauptsächlich die Identifizierung Nutzender eingesetzt,
-z.B. beim Login in geschützte Bereiche eines Webangebots. 
+z.B. beim Login in geschützte Bereiche. 
 So kann die Berührung eines Fingerabdrucksensors oder die Gesichtserkennung
 die Einfügung eines im System gespeicherten Passwortes 
 für einen eingegebenen Nutzernamen freigeben. 
@@ -57,14 +51,11 @@ für einen eingegebenen Nutzernamen freigeben.
 ==== 3.2 Biometrische Steuerung 
 
 Ansätze für die biometrische Steuerung  gibt es etwa im Bereich digitaler Videoaufnahmen. 
-Manche Systeme halten den Schärfepunkt 
-automatisch auf einer (biometrisch identifizierten) Person, 
-wenn sich diese durch den Bildraum bewegt
-Andere Systeme bewegen den Zeiger automatisch an die Stelle, 
+Manche Systeme halten den Schärfepunkt automatisch auf einer (biometrisch identifizierten) Person, 
+wenn sich diese durch den Bildraum bewegt. Andere Systeme bewegen den Zeiger automatisch an die Stelle, 
 welche Nutzende fokussieren (eye-tracking) oder verarbeiten Sprachbefehle nur, 
-wenn die Srache eines hinterlegten Nutzenden erkannt wird.
-Auch in Spielen auf Basis von Augmented Reality 
-wäre die Steuerung über die Erkennung biometrischer Eigenschaften denkbar.
+wenn die Sprache eines hinterlegten Nutzenden erkannt wird.
+Auch in Spielen auf Basis von Augmented Reality wäre die Steuerung über die Erkennung biometrischer Eigenschaften denkbar.
 
 === 4. Bewertung
 
