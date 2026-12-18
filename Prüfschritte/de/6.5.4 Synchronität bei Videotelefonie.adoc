@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Videotelefonie unterstützt, soll die Zeitdifferenz zwischen Audio und Video nicht mehr als 100 Millisekunden betragen.
+Wenn der Prüfgegenstand (webanwendung oder App) Videotelefonie unterstützt, soll die Zeitdifferenz zwischen Audio und Video nicht mehr als 100 Millisekunden betragen.
 
 == Warum wird das geprüft?
 
@@ -26,7 +26,7 @@ dass Bild und Ton gleichzeitig übertragen werden.
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, 
-wenn das Webangebot Videotelefonie mit Sprachübertragung unterstützt.
+wenn der Prüfgegenstand Videotelefonie mit Sprachübertragung unterstützt.
 
 === 2. Prüfung
 
@@ -40,7 +40,7 @@ das bedeutet Bild und Ton werden nicht gleichzeitig übertragen)
 kann mit einem Testvideoanruf geprüft werden. 
 Dafür muss das Webangebot auf zwei verschiedenen Testgeräten im Browser laufen.
 
-. Webangebot auf zwei Geräten im Browser aufrufen
+. Prüfgegenstand auf zwei Geräten im Browser aufrufen
 . Videotelefonieverbindung zwischen beiden Angeboten herstellen
 . Synchronität zwischen Sprache und Video prüfen (Lippensynchronität). 
 Ist eine Zeitdifferenz deutlich wahrnehmbar?
