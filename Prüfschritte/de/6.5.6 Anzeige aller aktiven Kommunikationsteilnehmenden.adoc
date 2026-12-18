@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn ein Webangebot Videokonferenz-Funktionen (Zwei-Wege Sprach und Videokommunikation) bietet und die Aktivität von Sprechenden angezeigt wird, 
+Wenn der Prüfgegenstand (Webangebot oder App) Videokonferenz-Funktionen (Zwei-Wege Sprach und Videokommunikation) bietet und die Aktivität von Sprechenden angezeigt wird, 
 soll dies die Anzeige der Aktivität für alle Nutzenden, z.B. auch solche, die über Gebärdensprache oder Echtzeit-Texteingabe kommunizieren, gewährleistet sein. 
 
 == Warum wird das geprüft?
@@ -17,12 +17,12 @@ wer gerade aktiv Eingaben macht, egal ob Nutzende gebärden, sprechen oder xchtz
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, 
-wenn ein Webangebot Zwei-Wege-Sprach- und Videokommunikation unterstützt 
+wenn der Prüfgegenstand Zwei-Wege-Sprach- und Videokommunikation unterstützt 
 und eine Anzeige der Sprechaktivität von Sprechenden bietet.
 
 === 2. Prüfung
 
-. Webangebot auf zwei Geräten im Browser mit abweichenden Nutzenden-Konten starten.
+. Prüfgegenstand auf zwei Geräten im Browser mit abweichenden Nutzenden-Konten starten.
 . Videotelefonie-Verbindung zwischen den beiden Instanzen des Webangebots herstellen.
 . Auf dem verbundenen Gerät die Eingabe von Gebärden starten.
 . Prüfen,
