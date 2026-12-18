@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn der Prüfgegenstand Videotelefonie unterstützt, 
+Wenn der Prüfgegenstand (webanwendung oder App) Videotelefonie unterstützt, 
 soll eine Bildwiederholfrequenz (framerate) 
 von mindestens 20 Bildern pro Sekunde unterstützt werden. 
 Besser ist eine Bildwiederholfrequenz von 30 Bildern pro Sekunde.
