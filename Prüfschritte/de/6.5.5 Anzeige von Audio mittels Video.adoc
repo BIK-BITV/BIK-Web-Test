@@ -18,11 +18,11 @@ Darüber hinaus hilft es allen, die die Sprachbeiträge den Teilnehmern nicht sp
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, 
-wenn das Webangebot Videotelefonie mit Sprachübertragung unterstützt.
+wenn der Prüfgegenstand Videotelefonie mit Sprachübertragung unterstützt.
 
 === 2. Prüfung
 
-. Webangebot auf zwei verschiedenen Geräten im Browser 
+. Prüfgegenstand auf zwei verschiedenen Geräten im Browser 
 mit abweichenden Nutzenden-Konten starten.
 . Videotelefonie-Verbindung zwischen den beiden Instanzen des Webangebots herstellen.
 . Auf dem verbundenen Gerät Spracheingaben machen und auf dem Prüfgerät überprüfen, 
