@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe bietet, soll es in der Lage sein, Echtzeit-Texteingaben mit einer Kapazität vom 90 Zeichen pro Sekunde zu empfangen und zu verarbeiten,  wobei die Eingaben von drei gleichzeitig aktiven Quellen mit je 30 Zeichen pro Sekunde herrühren. 
+Wenn der Prüfgegenstand (Webangebot oder App) Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe bietet, soll es in der Lage sein, Echtzeit-Texteingaben mit einer Kapazität vom 90 Zeichen pro Sekunde zu empfangen und zu verarbeiten,  wobei die Eingaben von drei gleichzeitig aktiven Quellen mit je 30 Zeichen pro Sekunde herrühren. 
 
 == Warum wird das geprüft?
 
@@ -14,14 +14,14 @@ Die Echtzeit-Kommunikation soll leistungsfähig genug sein, mehrere Teilnehmer, 
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn das Webangebot Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
 
 === 2. Prüfung
 . Kommunikationsschnittstelle von Teilnehmer 1 mit mindestens drei anderen Teilnehmern verbinden (möglicherweise über Testsoftware, die über eine Terminal-Kommunikationsschnittstelle die anderen Endgeräte bedient).
 . Text von allen drei Teilnehmern gleichzeitig senden – jeder Teinehmer sendet 10 Sekunden lang einen kontinuierlichen Textstrom, entweder über Testsoftware oder (weniger zuverlässig) 
 durch Kopieren und Einfügen von 300 Zeichen Testtext.
 
-. Überprüfen Sie, ob bei Teilnehmer 1 der Text der anderen Teilnehmer auf der Kommunikationsschnittstelle empfangen und angezeigt wird.
+. Prüfen, ob bei Teilnehmer 1 der Text der anderen Teilnehmer auf der Kommunikationsschnittstelle empfangen und angezeigt wird.
 
 === 3. Bewertung
 ==== Erfüllt
