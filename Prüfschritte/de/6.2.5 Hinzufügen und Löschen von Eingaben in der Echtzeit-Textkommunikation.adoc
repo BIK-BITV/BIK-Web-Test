@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Echtzeit-Textkommunikation (RTT, Real-Time Text) unterstützt und Texteingaben entgegennimmt, muss es möglich sein, den eingegebenen Text vom jeweiligen Ende des Textes her zu löschen und durch korrigierte Eingaben zu ersetzen, auch über Zeilenumbrüche oder andere Abgrenzungen des Eingabeendes hinaus. Dies betrifft sowohl manuelles Löschen und Hinzufügen als auch automatische Korrekturen.
+Wenn der Prüfgegenstand (Webangebot oder App) Echtzeit-Textkommunikation (RTT, Real-Time Text) unterstützt und Texteingaben entgegennimmt, muss es möglich sein, den eingegebenen Text vom jeweiligen Ende des Textes her zu löschen und durch korrigierte Eingaben zu ersetzen, auch über Zeilenumbrüche oder andere Abgrenzungen des Eingabeendes hinaus. Dies betrifft sowohl manuelles Löschen und Hinzufügen als auch automatische Korrekturen.
 
 == Warum wird das geprüft?
 
@@ -14,7 +14,7 @@ Menschen, die Echtzeit-Texteingaben kommunizieren, sollen die Möglichkeit haben
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn das Webangebot Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
 
 === 2. Prüfung
 
