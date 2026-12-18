@@ -4,8 +4,8 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Webangebote mit Videotelefonie-Funktion sollen mindestens 
-die QVGA-Auflösung für die Videoübertragung unterstützen. 
+Hat der Prüfgegenstand (Webangebot oder App) eine Videotelefonie-Funktion, sollen mindestens 
+die QVGA-Auflösung für die Videoübertragung unterstützt werden. 
 Üblicherweise entspricht dies 320 x 240 Pixel. 
 Bei anderen Seitenverhältnissen müssen entsprechend 76.800 Bildpunkte geboten werden.
 
@@ -22,7 +22,7 @@ eine simultane Verschriftlichung besser verstehen können.
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn das Webangebot Videotelefonie unterstützt.
+Der Prüfschritt ist anwendbar, wenn der prüfgegenstand Videotelefonie unterstützt.
 
 === 2. Prüfung
 . Die technische Dokumentation des Webangebots konsultieren.  
