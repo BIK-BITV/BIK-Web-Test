@@ -4,8 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Videotelefonie unterstützt, 
-soll Audio-Aktivität visuell angezeigt werden.
+Wenn der Prüfgegenstand (Webangebot oder App) Videotelefonie unterstützt, soll Audio-Aktivität visuell angezeigt werden.
 
 == Warum wird das geprüft?
 
