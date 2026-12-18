@@ -28,7 +28,7 @@ Häufiger jedoch sind zuschaltbare Untertitel (_closed subtitles_, früher _clos
 . Wenn eine Untertitel-Datei eingebunden ist, prüfen, ob der Videoplayer eine Möglichkeit bietet, diese ein- und auszublenden.
 
 ==== 2.2 Apps
-Wenn kein Bedienelement für Untertitelung vorhanden ist, ist nicht eindeutig zu prüfen, ob zuschaltbare Untertitel vorliegen und diese nur nicht eingeschaltet werden können, weil der Plaxer in der App entsprechende Bedienelemente nicht bietet. Ggf. die technische Dokumentation der App (falls vorhanden) oder den Anbieter zu diesem Punkt befragen.
+Wenn kein Bedienelement für Untertitelung vorhanden ist, ist nicht eindeutig zu prüfen, ob zuschaltbare Untertitel vorliegen und diese nur nicht eingeschaltet werden können, weil der Player in der App entsprechende Bedienelemente nicht bietet. Ggf. die technische Dokumentation der App (falls vorhanden) oder den Anbieter zu diesem Punkt befragen.
 
 === 3. Hinweise
 
