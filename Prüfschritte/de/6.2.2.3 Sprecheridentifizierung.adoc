@@ -11,7 +11,7 @@ gleichermaßen identifizierbar sein.
 
 == Warum wird das geprüft?
 
-Für alle Teilnehmenden in einer entfernten Kommunikation ist es sehr wichtig, 
+Für alle Teilnehmenden in einer Zwei-Wege-Kommunikation ist es sehr wichtig, 
 sehen oder ermitteln zu können, wer gerade spricht, 
 um sich in Antworten auf sie oder ihn beziehen zu können. 
 Sprach-Eingaben und Text-Eingaben sollen deshalb gleichranging behandelt werden.
@@ -28,7 +28,7 @@ Der aktive Sprecher wird dabei in der Web-App markiert oder anderweitig hervorge
 
 . Prüfgegenstand aufrufen 
 . Zwei-Wege Kommunikation mit anderen Teilnehmern starten.
-. Prüfen, ob aktive Sprechende über Sprache identifiziert und in der Anwendung markiert 
+. Prüfen, ob Sprechende durch ihre Spracheingabe identifiziert und in der Anwendung markiert 
 oder anderweitig hervorgehoben werden.
 . Ist dies der Fall, prüfen, ob auch Teilnehmende,
 die Echtzeit-Texteingabe verwenden, 
@@ -36,7 +36,7 @@ beim Eingeben markiert oder anderweitig hervorgehoben werden.
 
 === 3. Bewertung
 ==== Erfüllt:
-Teilnehmende sind, wenn sie sprechen, markiert oder hervorgehoben.
+Teilnehmende, die Echtzeit-Texteingabe nutzen, sind während der Eingabe ebenso markiert oder hervorgehoben wie Sprechende.
 
 == Quellen
 * https://labs.etsi.org/rep/HF/en301549/uploads/272bede3724c5c99efe777f778201f70/tr_103708v010101p.pdf[Human Factors (HF); Real-Time Text (RTT) in Multiparty Conference Calling / ETSI TR 103 708 V1.1.1 (2022-08)]
