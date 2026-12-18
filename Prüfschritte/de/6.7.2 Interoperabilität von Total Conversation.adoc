@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Zwei-Wege-Sprachkommunikation und Zwei-Wege-Videokommunikation in Echtzeit mit anderen Nutzenden ermöglicht, muss die Dokumentation auf die wichtigsten Video-Spezifikationen verweisen, mit denem das Angebot Interoperabilität und damit umfassende Kommunikation ("Total Conversation") ermöglicht.
+Wenn der Prüfgegenstand (Webangebot oder App) Zwei-Wege-Sprachkommunikation und Zwei-Wege-Videokommunikation in Echtzeit mit anderen Nutzenden ermöglicht, muss die Dokumentation auf die wichtigsten Video-Spezifikationen verweisen, mit denem das Angebot Interoperabilität und damit umfassende Kommunikation ("Total Conversation") ermöglicht.
 
 Dies kann in der Dokumentation geschehen durch Informationen über
 
@@ -19,10 +19,10 @@ Für Nutzende verschiedener IT-Umgebungen kann es ggf. hilfreich sein, über die
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, den das Webangebot Funktionen für Vido- und Sprachkommunikation mit anderen Teilnehmern bietet.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Funktionen für Vido- und Sprachkommunikation mit anderen Teilnehmern bietet.
 
 === 2. Prüfung
-. Dokumentation des Webangebots aufrufen. Wenn keine Dokumentation vorhanden ist, ist der Prüfschritt nicht erfüllt.
+. Dokumentation des Prüfgegenstands aufrufen. Wenn keine Dokumentation vorhanden ist, ist der Prüfschritt nicht erfüllt.
 . Werden in der Dokumentation des Webangebots Spezifikationen für Video-Interoperabilität genannt, die die Anforderungen an "Total Conversation" (6.1-6.5) erfüllen und den Spezifikationen anderer Teilnehmer entsprechen?
 . Wird alternativ auf den Standard https://www.itu.int/rec/T-REC-H.264-202108-S[H.264 : Advanced video coding for generic audiovisual services] [i.74] in wenigstens Version 10 und wenigstens _constrained baseline level 3_ für Funktionen einschießlich Codierung und Präsentation verwiesen oder, wo Codec-Abastimmung implementiert ist auf die Standards https://www.itu.int/rec/T-REC-H.265-202108-S/en[H.265 : High efficiency video coding] [i.75] und
 https://datatracker.ietf.org/doc/html/rfc6386[IETF RFC 6386 - VP8] [i.76] (um Transcodierung zu vermeiden)?
