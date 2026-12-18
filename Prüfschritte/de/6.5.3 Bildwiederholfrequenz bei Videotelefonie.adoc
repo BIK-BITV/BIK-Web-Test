@@ -4,9 +4,9 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Videotelefonie unterstützt, 
-soll sie eine Bildwiederholfrequenz (framerate) 
-von mindestens 20 Bildern pro Sekunde unterstützen. 
+Wenn der Prüfgegenstand Videotelefonie unterstützt, 
+soll eine Bildwiederholfrequenz (framerate) 
+von mindestens 20 Bildern pro Sekunde unterstützt werden. 
 Besser ist eine Bildwiederholfrequenz von 30 Bildern pro Sekunde.
 
 == Warum wird das geprüft?
@@ -20,7 +20,7 @@ Auch die unterstützende Wahrnehmung von Mimik und Gestik verlangt eine ausreich
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, 
-wenn das Webangebot Videotelefonie unterstützt.
+wenn der Prüfgegenstand Videotelefonie unterstützt.
 
 === 2. Prüfung
 
@@ -29,9 +29,9 @@ müssen derzeit die Angaben des Software-Herstellers
 mit den eigenen visuellen Eindrücken abgeglichen werden. 
 Für die Prüfung muss das Webangebot auf zwei Geräten geöffnet werden.
 
-. Die unterstützte Bildwiederholfrequenz der Dokumentation des Web-Angebots entnehmen oder vom Hersteller erfragen. 
+. Die unterstützte Bildwiederholfrequenz der Dokumentation des Prüfgegenstands entnehmen oder vom Hersteller erfragen. 
 Werden mindestens 20 Bilder pro Sekunde unterstützt?
-. Webangebot auf zwei Geräten öffnen
+. Prüfgegenstand auf zwei Geräten öffnen
 . Videotelefonieverbindung zwischen den Geräten herstellen
 . Prüfen, ob das Bild flüssig dargestellt wird. Scheint die Angabe des Herstellers über die Bildwiederholfrequenz plausibel?
 
