@@ -13,7 +13,7 @@ Nutzende bedienen sich bei der Texteingabe ganz unterschiedlicher Eingabemethode
 == Wie wird das geprüft?
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn das Webangebot Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
 
 === 2. Prüfung
 . Alle verfügbaren Text-Eingabemöglichkeiten auf dem Gerät ausprobieren (z. B. physische Tastatur oder Bildschirmtastatur, Spracheingabe, alternative Tastaturen, oder über Anschlüsse
