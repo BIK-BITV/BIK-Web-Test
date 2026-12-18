@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Telekommunikationsfunktionen mit Anrufer-Identifizierung bietet, 
+Wenn dder Prüfgegenstand (Webangebot oder App) Telekommunikationsfunktionen mit Anrufer-Identifizierung bietet, 
 soll die Identifizierung (auch) in Textform verfügbar und programmatisch
 ermittelbar sein.
 
@@ -17,17 +17,17 @@ den Anrufer identifizieren können.
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn das Webangebot Telekommunikationsfunktionen 
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Telekommunikationsfunktionen 
 mit Anrufidentifizierung bietet. 
 Anrufidentifizierung bedeutet hier die Signalisierung bzw. Anzeige des Anrufenden.
 
 === 2. Prüfung
 
-Für die Prüfung muss das Webangebot ggf. auf zwei Geräten geöffnet werden.
+Für die Prüfung muss der Prüfgegenstand bzw. die Anwendung auf zwei Geräten geöffnet werden.
 
 . Screenreader starten
-. Webangebot öffnen
-. Anruf von einem zweiten Gerät tätigen
+. Anwendung starten
+. Anruf von einem zweiten Gerät aus tätigen
 . Die Anzeige muss den Anrufenden in irgend einer Weise in Textform identifizieren, z. B. über die Telefonnummer oder über den für die Nummer hinterlegten Namen des Anrufers.
 . Prüfen, wie der Anruf in Zusammenhang mit dem aktiviertem Screenreader signalisiert wird. Sind die Informationen über den Anrufenden in Textform verfügbar und auch programmatisch ermittelbar?
 
