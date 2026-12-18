@@ -28,11 +28,8 @@ Der aktive Sprecher wird dabei in der Web-App markiert oder anderweitig hervorge
 
 . Prüfgegenstand aufrufen 
 . Zwei-Wege Kommunikation mit anderen Teilnehmern starten.
-. Prüfen, ob Sprechende durch ihre Spracheingabe identifiziert und in der Anwendung markiert 
-oder anderweitig hervorgehoben werden.
-. Ist dies der Fall, prüfen, ob auch Teilnehmende,
-die Echtzeit-Texteingabe verwenden, 
-beim Eingeben markiert oder anderweitig hervorgehoben werden.
+. Prüfen, ob Sprechende durch ihre Spracheingabe identifiziert und in der Anwendung markiert oder anderweitig hervorgehoben werden.
+. Ist dies der Fall, prüfen, ob auch Teilnehmende, die Echtzeit-Texteingabe verwenden, gleichermaßen hervorgehoben werden.
 
 === 3. Bewertung
 ==== Erfüllt:
