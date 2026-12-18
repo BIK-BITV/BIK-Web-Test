@@ -4,9 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn dder Prüfgegenstand (Webangebot oder App) Telekommunikationsfunktionen mit Anrufer-Identifizierung bietet, 
-soll die Identifizierung (auch) in Textform verfügbar und programmatisch
-ermittelbar sein.
+Anrufer-Identifizierung ist wenn vorhanden (auch) in Textform verfügbar und programmatisch ermittelbar.
 
 == Warum wird das geprüft?
 
