@@ -17,15 +17,18 @@ Häufiger jedoch sind zuschaltbare Untertitel (_closed subtitles_, früher _clos
 
 === 1. Anwendbarkeit des Prüfschritts
 
-* Der Prüfschritt ist anwendbar, wenn die Webseite aufgezeichnete Videos mit synchroner Bild- und Tonspur anbietet und zuschaltbare Untertitel vorhanden sind.
+* Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand aufgezeichnete Videos mit synchroner Bild- und Tonspur anbietet und zuschaltbare Untertitel vorhanden sind.
 * Werden permanent sichtbare Untertitel (_open subtitles_, früher _open captions_) als fester Bestandteil der Videodaten angeboten, ist dieser Prüfschritt nicht anwendbar.
 * Aufgezeichnete Videos ohne Tonspur (stumme Videos) brauchen keine Untertitelung, der Prüfschritt ist für sie nicht anwendbar.
 
 === 2. Prüfung
-
+==== 2.1 Webangebote
 . Text-Dateien für Untertitelungen werden meist über das HTML 5 ``track``-Element eingebunden. Im Quellcode prüfen, ob über das `track`-Element eine Untertitel-Datei eingebunden ist. Das ``kind``-Attribut legt die Art der Texteinblendung fest. Der Wert ``subtitles`` zeigt an, dass es sich um Untertitel handelt (Transkription oder Übersetzung des Dialogs). Der Wert ``captions`` zeigt an, dass es sich um Untertitel für hörgeschädigte und gehörlose Menschen handelt.
 . Manche Player binden Untertitel-Dateien auch außerhalb des `video`-Elements ein.
 . Wenn eine Untertitel-Datei eingebunden ist, prüfen, ob der Videoplayer eine Möglichkeit bietet, diese ein- und auszublenden.
+
+==== 2.2 Apps
+Wenn kein Bedienelement für Untertitelung vorhanden ist, ist nicht eindeutig zu prüfen, ob zuschaltbare Untertitel vorliegen und diese nur nicht eingeschaltet werden können, weil der Plaxer in der App entsprechende Bedienelemente nicht bietet. Ggf. die technische Dokumentation der App (falls vorhanden) oder den Anbieter zu diesem Punkt befragen.
 
 === 3. Hinweise
 
