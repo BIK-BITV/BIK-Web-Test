@@ -42,7 +42,7 @@ Wenn kein Bedienelement für Untertitelung vorhanden ist, ist nicht eindeutig zu
 
 ==== Nicht voll erfüllt
 
-* Für ein Video ist eine zuschaltbare Untertitel-Datei vorhanden, der Player bietet jedoch keine Möglichkeit, diese zuzuschalten oder abzuschalten.
+* Für ein Video sind zuschaltbare Untertitel vorhanden, der Player bietet jedoch keine Möglichkeit, diese zuzuschalten oder abzuschalten.
 
 == Quellen
 * https://developer.mozilla.org/en-US/docs/Web/Guide/Audio_and_video_delivery/Adding_captions_and_subtitles_to_HTML5_video[Adding captions and subtitles to HTML video] (Mozilla Foundation, mdn web docs)
