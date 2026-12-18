@@ -4,7 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Echtzeit-Textkommunikation (RTT, Real-Time Text) unterstützt 
+Wenn der Prüfgegenstand (Webangebot oder App) Echtzeit-Textkommunikation (RTT, Real-Time Text) unterstützt 
 und Texteingaben entgegennimmt, 
 soll die kleinste Texteinheit (einzelne über die Tastatur eingegebene Zeichen oder Wörter, aber auch Eingaben über Sprachherkennung oder Eingaben, die über Kopieren und Einfügen erzeugt wurden) in maximal 500 Millisekunden abgeschickt werden. 
 Es geht hier also um Systeme, 
@@ -22,7 +22,7 @@ Die Eingaben sollen unmittelbar oder nur mit geringer Verzögerung für andere T
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn das Webangebot Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand Zwei-Wege-Kommunikation mit Echtzeit-Texteingabe (RTT, Real-Time Text) unterstützt.
 
 === 2. Prüfung
 
