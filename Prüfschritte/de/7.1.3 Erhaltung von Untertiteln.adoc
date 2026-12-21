@@ -38,7 +38,7 @@ konvertieren oder aufnehmen kann.
 === 2. Prüfung
 
 Wenn die Prüfgegenstand Videos mit Untertiteln konvertiert oder aufnimmt, 
-Video konvertieren bzw. aufnehmen und anschließend in einem konformen Player abspielen:
+Video konvertieren bzw. aufnehmen und anschließend in einem konformen Player abspielen.
 
 * Sind alle Untertitel aus der Quelle weiterhin vorhanden?
 * Lassen sich alle Untertitel anzeigen?
