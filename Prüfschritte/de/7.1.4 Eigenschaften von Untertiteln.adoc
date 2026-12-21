@@ -4,22 +4,21 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Videos mit zuschaltbaren Untertiteln (_closed subtitles_, früher _closed captions_) enthält, 
+Wenn der Prüfgegenstand (Webangebot oder App) Videos mit zuschaltbaren Untertiteln (_closed subtitles_, früher _closed captions_) enthält, 
 lassen sich die Untertitel anpassen, z.B. hinsichtlich ihrer Schriftgröße.
 
 == Warum wird das geprüft?
 
 Bei Videos mit zuschaltbaren Untertiteln ist es für Untertitel-Nutzende hilfreich, 
 die visuelle Darstellung der Untertitel anpassen zu können, 
-zum Beispiel, die Schrift größer stellen zu können 
-oder den Kontrast des Texts erhöhen zu können.
+zum Beispiel, die Schrift größer stellen zu können oder den Kontrast des Texts erhöhen zu können.
 
 == Wie wird geprüft?
 
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, 
-wenn das Webangebot Videos mit zuschaltbaren Untertiteln enthält (_closed subtitles_, früher _closed captions_). 
+wenn der Prüfgegenstand Videos mit zuschaltbaren Untertiteln enthält (_closed subtitles_, früher _closed captions_). 
 Auf permanent sichtbare Untertitel, die Teil des Videobildes sind (_open subtitles_, früher _open captions_), 
 ist der Prüfschritt nicht anwendbar.
 
@@ -41,7 +40,7 @@ Schriftart, Größe, Opazität des Untertitel-Bereichs, und Schriftumrandungen.
 nicht über Einstellungen des Video-Players, 
 sondern durch browserseitige oder systemseitige Einstellungen anpassen lässt 
 (wenn also etwa die Vergrößerung der Schriftgröße 
-oder angepasste Farb-Schemata in den Browser-Einstellungen 
+oder angepasste Farb-Schemata in den Browser-Einstellungen oder, bei Apps, Bedienungshilfen-Einstellungen 
 sich auf die Darstellung der Untertitel auswirken).
 
 === 4. Bewertung
