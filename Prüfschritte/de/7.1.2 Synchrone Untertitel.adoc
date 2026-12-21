@@ -16,15 +16,18 @@ Die https://www.ndr.de/fernsehen/barrierefreie_angebote/untertitel/Untertitel-St
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn auf der Webseite aufgezeichnete Videos mit synchroner Bild- und Tonspur sowie zuschaltbare Untertitel (closed captions) vorhanden sind.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand aufgezeichnete Videos mit synchroner Bild- und Tonspur sowie zuschaltbare Untertitel (closed captions) vorhanden sind.
 
 === 2. Prüfung
 
 ==== 2.1 Prüfung von Untertiteln eines aufgezeichneten Videos:
 
-. Das Video in dem auf der Webseite eingebundenen Player abspielen.
+. Im Prüfgegenstand Seite oder Ansicht mit dem Video öffnen.
+. Das Video im Player abspielen.
 . Prüfen, ob die Untertitel synchron zum Ton angezeigt werden.
-. Werden Untertitel nicht synchron angezeigt, kann das an den technischen Möglichkeiten des Players oder an fehlerhaften Zeitstempel in der Untertitel-Datei liegen.
+. Werden Untertitel nicht synchron angezeigt, kann das an den technischen Möglichkeiten des Players oder an fehlerhaften Zeitstempeln in der Untertitel-Datei liegen.
+
+==== 2.2 Webangebote mit nicht synchronen Untertiteln: Prüfung der Untertitel-Datei
 . Um festzustellen, ob die Ursache beim Player liegt oder an der Untertitel-Datei, können die Zeitstempel der Untertitel-Datei stichprobenartig geprüft werden. 
 ** Dazu im Inspektor des Browsers das `track`-Element suchen. Die Untertitel-Datei ist als .vtt oder .srt-Datei über das `track`-Element eingebunden. 
 ** Mit der Maus über den Dateipfad fahren. Mit der rechten Maustaste das Kontextmenü öffnen und mit Hilfe der Funktion "Link in neuem Tab anzeigen" die Untertitel anzeigen.
@@ -32,13 +35,15 @@ Der Prüfschritt ist anwendbar, wenn auf der Webseite aufgezeichnete Videos mit 
 . Prüfen, ob die Zeitstempel korrekt sind.
 . Wenn die Zeitcodierung in der Track-Datei Fehler aufweist, ist davon auszugehen, dass der Fehler nicht beim Player liegt. Dieser Prüfschritt ist erfüllt. 
 
-=== 3. Hinweise
+==== 2.3 Apps mit nicht synchronen Untertiteln
+. Falls das Video sich in einem Webview der App befindet, ist ggf. die Prüfung der eingebundenen HTML-Seite möglich, falls deren Ort ermittelbar und aufrufbar ist. Siehe dafür Punkt 2.2.
+. Falls das Video direkt in die App eingebunden ist, ist eine Prüfung ohne Rücksprache mit dem Anbieter nicht möglich.
 
+=== 3. Hinweise 
+==== Nicht synchrone Untertitel des Webangebots
 Wenn Fehler in der Zeitcodierung der Track-Datei gefunden werden, ist davon auszugehen, dass der Fehler nicht beim Player liegt. Es ist es jedoch nicht ganz auszuschließen, dass eine nicht vorhandene Synchronität an der Untertitel-Datei _und_ am Player liegt.
 
-Es ist sinnvoll, stichprobenartig zu prüfen, ob es im Webangebot Videos gibt, bei denen die Untertitel synchron zum Ton dargestellt werden. Wenn dies der Fall ist, ist das ein Hinweis, dass der Player Untertitel prinzipiell korrekt darstellt. Der Prüfschritt ist damit erfüllt, Probleme mit der Synchronität sind dann höchstwahrscheinlich bei den Inhalten zu suchen und nicht im eingebundenen Player.
-
-Hinweise zu diesem Prüfschritt können Sie auf GitHub https://github.com/BIK-BITV/BIK-Web-Test/issues[in einem Issue hinterlassen].
+Sind die Untertitel eines Videos nicht syncchron, ist es sinnvoll, stichprobenartig zu prüfen, ob es im Prüfgegenstand andere Videos gibt, bei denen die Untertitel synchron zum Ton dargestellt werden. Wenn dies der Fall ist, ist das ein Hinweis, dass der Player Untertitel prinzipiell korrekt darstellt. Der Prüfschritt ist damit erfüllt, Probleme mit der Synchronität sind dann höchstwahrscheinlich bei den Inhalten zu suchen und nicht im verwendeten Player.
 
 === 4. Bewertungen
 
