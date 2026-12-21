@@ -23,9 +23,8 @@ sind weiterhin erfüllt.
 
 == Warum wird das geprüft?
 
-Wenn das Webangebot Videos mit Untertiteln überträgt, konvertiert oder aufnimmt,  
-sollen diese Untertitel in gleicher Weise nutzbar sein 
-wie vor dem Vorgang. 
+Wenn der Prüfgegenstand (Webangebot oder App) Videos mit Untertiteln überträgt, konvertiert oder aufnimmt,  
+sollen diese Untertitel danach in gleicher Weise nutzbar sein wie vor dem Vorgang. 
 Dazu gehört, dass sie sich anzeigen lassen und synchron dargestellt werden.
 
 == Wie wird geprüft?
@@ -33,13 +32,13 @@ Dazu gehört, dass sie sich anzeigen lassen und synchron dargestellt werden.
 === 1. Anwendbarkeit des Prüfschritts
 
 Der Prüfschritt ist anwendbar, 
-wenn das Webangebot Videos mit Untertiteln übertragen, 
+wenn der Prüfgegenstand Videos mit Untertiteln übertragen, 
 konvertieren oder aufnehmen kann.
 
 === 2. Prüfung
 
-Wenn die Webseite Videos mit Untertiteln konvertiert oder aufnimmt, 
-Video anschließend in einem konformen Player abspielen:
+Wenn die Prüfgegenstand Videos mit Untertiteln konvertiert oder aufnimmt, 
+Video konvertieren bzw. aufnehmen und anschließend in einem konformen Player abspielen:
 
 * Sind alle Untertitel aus der Quelle weiterhin vorhanden?
 * Lassen sich alle Untertitel anzeigen?
@@ -67,16 +66,7 @@ lassen sich Untertitel nicht mehr anzeigen oder sind nicht mehr synchron zum Ton
 In diesem Prüfschritt wird geprüft, ob es durch die Übertragung, 
 Konvertierung oder Aufnahme zu Problemen hinsichtlich der Anzeige 
 oder Synchronität von Untertiteln kommt.
-In den Prüfschritten
-ifdef::env_embedded[7.1.1 "Wiedergabe von Untertiteln"]
-ifndef::env_embedded[]
-<<7.1.1 Wiedergabe von Untertiteln.adoc#,7.1.1 Wiedergabe von Untertiteln>>
-endif::env_embedded[]
-und
-ifdef::env_embedded[7.1.2 "Synchrone Untertitel"]
-ifndef::env_embedded[]
-<<7.1.2 Synchrone Untertitel.adoc#,7.1.2 Synchrone Untertitel>>
-endif::env_embedded[]
+In den Prüfschritten 7.1.1 "Wiedergabe von Untertiteln" und 7.1.2 "Synchrone Untertitel"
 geht es hingegen um Videos, die auf der Webseite bereits vorhanden sind.
 
 === Einordnung des Prüfschritts nach EN 301 549 V4.1.1
