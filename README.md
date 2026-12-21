@@ -7,6 +7,16 @@ Willkommen im Projektverzeichnis des [BIK BITV-Test](https://bitvtest.de/) zur E
 Dieses Projekt widmet sich der Pflege und Weiterentwicklung der [🞂 Prüfschritte](Prüfschritte/de/) des **BIK BITV-Test (Web)**.
 Die zugrunde liegenden Kriterien richten sich nach der aktuell veröffentlichen [EU Norm 301 549 V3.2.1 (PDF)](https://www.etsi.org/deliver/etsi_en/301500_301599/301549/03.02.01_60/en_301549v030201p.pdf).
 
+## Abgedeckte Prüfschritte
+
+Dieses Repository enthält die Prüfschritte, die nur für Webanwendungen gelten. Die übrigen, für Web und App gemeinsamen Prüfschritte werden im Repository [BIK-Shared](https://github.com/BIK-BITV/BIK-Shared) gepflegt.
+
+| Repository | Inhalt | Kapitel der EN 301 549 |
+|---|---|---|
+| [BIK-Web-Test](https://github.com/BIK-BITV/BIK-Web-Test) | Prüfschritte nur für Webanwendungen | 9 |
+| [BIK-App-Test](https://github.com/BIK-BITV/BIK-App-Test) | Prüfschritte nur für mobile Apps | 11 |
+| [BIK-Shared](https://github.com/BIK-BITV/BIK-Shared) | Gemeinsame Prüfschritte für Web und App | 5, 6, 7, 12 und 13 |
+
 ## Mitwirkung
 
 Sie sind herzlich eingeladen, sich in die Pflege und Weiterentwicklung der Prüfschritte einzubringen.
