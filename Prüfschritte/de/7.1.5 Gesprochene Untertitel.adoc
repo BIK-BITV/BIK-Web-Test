@@ -5,7 +5,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn das Webangebot Videos enthält, für die gesprochene Untertitel bereitgestellt werden, 
+Wenn der Prüfgegenstand (Webangebot oder App) Videos enthält, für die gesprochene Untertitel bereitgestellt werden, 
 sollen es für Nutzende möglich sein, die Ausgabe gesprochener Untertitel zu aktivieren.
 
 == Warum wird das geprüft?
@@ -17,7 +17,7 @@ ist die Ausgabe von gesprochenen Untertiteln wichtig. Wenn diese vom Webangebot 
 
 === 1. Anwendbarkeit des Prüfschritts
 
-Der Prüfschritt ist anwendbar, wenn das Webangebot gesprochene Untertitel bereithält.
+Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand gesprochene Untertitel bereithält.
 
 === 2. Prüfung
 
@@ -28,7 +28,7 @@ Falls dies über eingebettete alternative Audiotracks umgesetzt ist, ist dies gg
 
 === 3. Hinweise
 
-Der Prüfschritt bezieht sich nicht auf die generierte Echtzeit-Ausgabe von Text-Untertiteln (diese ist ggf. über Browser-Pugins möglich), sondern auf gesprochene Untertitel, die als Audio-Datei bzw. alternative Video-Version bereitgestellt werden. Dies kann ggf. über die Auswahl einer alternativen Tonspur im Player geschehen, z. B. über das ``AudioTrack.enabled`` Attribut. Die Unterstützung der ``AudioTrack``-API ist bislang noch nicht breit - vergl. https://caniuse.com/?search=AudioTrack[Can-I-use support table für AudioTrack]. Die gängigere Alternative wäre die Bereitstellung eines alternativen Videos mit einer Tonspur, die gesprochene Untertitel enthält,
+Der Prüfschritt bezieht sich nicht auf die generierte Echtzeit-Ausgabe von Text-Untertiteln (diese ist bei Webangeboten ggf. über Browser-Pugins möglich), sondern auf gesprochene Untertitel, die als Audio-Datei bzw. alternative Video-Version bereitgestellt werden. Dies kann ggf. über die Auswahl einer alternativen Tonspur im Player geschehen, z. B. über das ``AudioTrack.enabled`` Attribut. Die Unterstützung der ``AudioTrack``-API ist bislang noch nicht breit - vergl. https://caniuse.com/?search=AudioTrack[Can-I-use support table für AudioTrack]. Die gängigere Alternative wäre die Bereitstellung eines alternativen Videos mit einer Tonspur, die gesprochene Untertitel enthält,
 
 === 4. Bewertung
 ==== Nicht erfüllt:
