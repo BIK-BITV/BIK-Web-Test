@@ -59,14 +59,9 @@ Der Prüfschritt ist anwendbar, wenn der Prüfgegenstand aufgezeichnete Videos m
 
 === Abgrenzung zu anderen Prüfschritten
 
-Inhalte, Qualität und Angemessenheit der Untertitel werden in Prüfschritt
-ifdef::env_embedded[9.1.2.2 "Aufgezeichnete Videos mit Untertiteln"]
-ifndef::env_embedded[]
-<<9.1.2.2 Aufgezeichnete Videos mit Untertiteln.adoc#,9.1.2.2 Aufgezeichnete Videos mit Untertiteln>>
-endif::env_embedded[]
-geprüft.
+Inhalte, Qualität und Angemessenheit der Untertitel werden in den Prüfschritten
+9.1.2.2 bzw. 11.1.2.2 "Aufgezeichnete Videos mit Untertiteln" geprüft.
 In diesem Prüfschritt wird geprüft, ob der eingebundene Player grundsätzlich in der Lage ist, Videos mit Untertiteln synchron darzustellen. 
-
 
 === Einordnung des Prüfschritts nach EN 301 549 V4.1.1
 
