@@ -54,7 +54,7 @@ Dabei muss darauf geachtet werden, dass im SVG selbst kein ``fill``-Attribut vor
 
 ==== 3.4 Systemseitige Einstellungen
 
-Systemseitige Einstellungen wie der Windows High Contrast Mode und deren Auswirkungen auf die Darstellung werden in diesem Prüfschritt nicht geprüft: Die Platform-Einstellungen sind lauf Anforderung die des Browsers. Natürlich können dennoch Hinweise auf mögliche Mängel vermerkt werden, sie solten jedoch die Bewertung in diesem Prüfschritt jedoch nicht beeinflussen.
+Systemseitige Einstellungen wie der Windows High Contrast Mode und deren Auswirkungen auf die Darstellung werden in diesem Prüfschritt nicht geprüft: Die Platform-Einstellungen sind laut Anforderung die des Browsers. Natürlich können dennoch Hinweise auf Mängel bezüglich der Übernahme systemseitiger Einstellungen vermerkt werden, sie sollten die Bewertung in diesem Prüfschritt jedoch nicht beeinflussen.
 
 === 4. Bewertung
 ==== Erfüllt
