@@ -4,8 +4,7 @@ include::include/attributes.adoc[]
 
 == Was wird geprüft?
 
-Wenn Nutzende dokumentierte Zugänglichkeitseinstellungen in der zugrundeliegenden Plattform setzen, darf das Webangebot diese Einstellungen nicht blockieren oder überschreiben. 
-Die zugrundeliegende Plattform für Webinhalte ist der Browser (bzw. User Agent), nicht das Betriebssystem.
+Wenn Nutzende Barrierefreiheitseinstellungen auf der Ebene der Plattform vornehmen, zum Beispiel in den Browser-Einstellungen größere Schrift oder ein eigenes Farbschema wählen, soll das Webangebot diese Einstellungen übernehmen bzw. nicht blockieren. Der Browser gilt dabei als die zugrundeliegenden Plattform, es zählen die Einstellungsmöglichkeiten im Browser (bzw. User Agent), nicht die Einstellungen auf Betriebssystem-Ebene.
 
 Im Einzelnen werden folgende Einstellungen beispielhaft genannt:
 
@@ -22,7 +21,7 @@ Nicht alle in der Anforderung genannten Einstellungen sind in allen Browsern ver
 
 == Warum wird das geprüft?
 
-Viele Nutzende brauchen über verschiedene Webangebote hinweg immer bestimmte persönliche Anpassungen der Darstellung. Sie ziehen es deshalb vor, grundliegende Einstellungen, z. B. Seitenzoom, eine größere Schrift, oder ein eigenes Farbschema, im Browser voreinzustellen. Webangebote solten die Übernahme solcher Einstellungen nicht verhindern. Ein Beispiel für solches Verhindern wäre die Setzung von Schriftgrößen im CSS mit dem Wert ``px`` (Pixel), der in manchen Browsern die browerseitige Textvergrößerung blockiert.
+Viele Menschen brauchen über verschiedene Webangebote hinweg immer bestimmte persönliche Anpassungen der Darstellung. Sie ziehen es deshalb vor, grundliegende Einstellungen, z. B. Seitenzoom, eine größere Schrift, oder ein eigenes Farbschema, im Browser voreinzustellen. Webangebote solten die Übernahme solcher Einstellungen nicht verhindern. Ein Beispiel für solches Verhindern wäre die Setzung von Schriftgrößen im CSS mit dem Wert ``px`` (Pixel), was in manchen Browsern die Übernahme der eingestellten Werte blockiert.
 
 == Wie wird das geprüft?
 
@@ -49,8 +48,8 @@ Wenn zur Prüfung andere Browser genutzt werden und sich die Darstellung trotz g
 ==== 3.2 Hinweis zur Prüfung mit Firefox
 Der Firefox-Browser übernimmt ggf. für ``button``-Elemente nicht die vom Nutzer gewählte Hintergrundfarbe bzw. setzt eine eigene Farbe. Dies darf nicht als Fehler bewertet werden.
 
-==== 3.3 CSS-Schlüsselwort `currentColor`
-Beim Einsatz von informationstragenden Grafiken kann für Inline-SVGs das https://kulturbanause.de/blog/das-currentcolor-keyword-von-css[CSS-Schlüsselwort ``currentColor``] verwendet werden. Es übernimmt die definierte Vordergrundfarbe (`color`). Wird für ein Inline-SVG ``fill: currentColor`` per CSS gesetzt, passt sich die Füllfarbe des Icons automatisch an die aktuelle Schrift- bzw. Vordergrundfarbe des umgebenden Elements an. Ändert sich die Vordergrundfarbe durch benutzerdefinierte Browsereinstellungen oder Kontrastmodi, wird diese auch vom SVG übernommen – die Grafik bleibt dadurch auch vor einer benutzerdefinierten Hintergrundfarbe gut sichtbar.
+==== 3.3 CSS-Schlüsselwort ``currentColor``
+Beim Einsatz von informationstragenden Grafiken kann für Inline-SVGs das https://kulturbanause.de/blog/das-currentcolor-keyword-von-css[CSS-Schlüsselwort ``currentColor``] verwendet werden. Es übernimmt die definierte Vordergrundfarbe (``color``). Wird für ein Inline-SVG ``fill: currentColor`` per CSS gesetzt, passt sich die Füllfarbe des Icons automatisch an die aktuelle Schrift- bzw. Vordergrundfarbe des umgebenden Elements an. Ändert sich die Vordergrundfarbe durch benutzerdefinierte Browsereinstellungen oder Kontrastmodi, wird diese auch vom SVG übernommen – die Grafik bleibt dadurch auch vor einer benutzerdefinierten Hintergrundfarbe gut sichtbar.
 Dabei muss darauf geachtet werden, dass im SVG selbst kein ``fill``-Attribut vorhanden ist, da dieses sonst die CSS-Regel überschreibt.
 
 === 3.4 Systemseitige Einstellungen
