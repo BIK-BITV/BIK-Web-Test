@@ -67,7 +67,7 @@ Die Seite wird im Firefox-Browser nach dem Vornehmen von abweichenden Einstellun
 * Aufgrund von benutzerdefinierten Farbeinstellungen treten Probleme auf, zum Beispiel:
 
 ** Für die Nutzung des Webauftritts wichtige informationstragende Grafiken oder grafische Bedienelemente sind nicht mehr sichtbar.
-** Unterschiedliche Zustände von Formularelementen (z. B. Auswahlschalter oder Kontrollkästchen) sind nicht mehr unterscheidbar.
+** Unterschiedliche Zustände von Custom-Formularelementen (z. B. Auswahlschalter oder Checkboxen) sind nicht mehr unterscheidbar.
 
 
 == Quellen?
