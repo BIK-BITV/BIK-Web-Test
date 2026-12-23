@@ -68,7 +68,7 @@ werden.
 Falls Image maps eingesetzt werden:
 
 Die Web Developer Tools öffnen und im Quellcode prüfen, ob für jeden
-Link (`area`-Element der Image map, aktiver Bereich) *und* für das Gesamtbild
+Link (``area``-Element der Image map, aktiver Bereich) *und* für das Gesamtbild
 der Image map ein gleichwertiger Alternativtext vorhanden ist (siehe
   <<2.6 Gleichwertige (äquivalente) Alternativtexte>>).
 
