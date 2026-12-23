@@ -47,7 +47,7 @@ Zur Prüfung sollte wenn möglich der Firefox-Browser genutzt werden, der diese 
 Wenn zur Prüfung andere Browser genutzt werden und sich die Darstellung trotz geänderter Voreinstellungen nicht ändert, kann dies am Browser oder auch an Vorgaben der Web-Anwendung liegen.
 
 ==== 3.2 Hinweis zur Prüfung mit Firefox
-Der Firefox-Browser übernimmt gg. für ``button``-Elemente nicht die vom Nutzer gewählte Hintergrundfarbe bzw. setzt eine eigene Farbe. Dies darf nicht als Fehler bewertet werden.
+Der Firefox-Browser übernimmt ggf. für ``button``-Elemente nicht die vom Nutzer gewählte Hintergrundfarbe bzw. setzt eine eigene Farbe. Dies darf nicht als Fehler bewertet werden.
 
 ==== 3.3 CSS-Schlüsselwort `currentColor`
 Beim Einsatz von informationstragenden Grafiken kann für Inline-SVGs das https://kulturbanause.de/blog/das-currentcolor-keyword-von-css[CSS-Schlüsselwort ``currentColor``] verwendet werden. Es übernimmt die definierte Vordergrundfarbe (`color`). Wird für ein Inline-SVG ``fill: currentColor`` per CSS gesetzt, passt sich die Füllfarbe des Icons automatisch an die aktuelle Schrift- bzw. Vordergrundfarbe des umgebenden Elements an. Ändert sich die Vordergrundfarbe durch benutzerdefinierte Browsereinstellungen oder Kontrastmodi, wird diese auch vom SVG übernommen – die Grafik bleibt dadurch auch vor einer benutzerdefinierten Hintergrundfarbe gut sichtbar.
